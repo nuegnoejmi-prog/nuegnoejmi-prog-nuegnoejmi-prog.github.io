@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>콩닥케어</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAASG0lEQVR4nO3dTZrbthIFUDqfd5s3TRaRTJP1+g0Spdtq/VAUARRwz5l6QoKFqktILX/bKOXHr3/8GH0NAK18+/v3b6OvgX94EJ0Z8AD3CQj9WOiGDHuA9wkFbVjUExn4AO0JBOewiG8w8AHGEwiOsWgvMvQB6hIG9rNQOxj6APMRBh6zOA8Y/ADzEwRusyhXDH2AdQkDHyzEvwx+gByCgABg8AMESw4CsTdu8ANwkRgE4m7Y4AfgnqQgEHOjBj8AeyUEgeVv0OAH4KiVg8CyN2bwA3CWFYPAL6MvoAXDH4AzrThXlko0Kz4gAGpZ5TRgiZsw+AHobfYgMP1HAIY/ACPMPn+mDgCzLz4Ac5t5Dk15fDHzggOwptk+EpjuBMDwB6Ci2ebTVAFgtsUFIMtMc2qK44qZFhQAtq3+RwLlTwAMfwBmVH1+lQ4A1RcPAB6pPMfKBoDKiwYAe1WdZyUDQNXFAoAjKs61cgGg4iIBwLuqzbcy31CstjAA0EqFvxAocQJg+AOQpMLcGx4AKiwCAPQ2ev4NDQCjbx4ARho5B4cFAMMfAMbNw+EfAQAA/Q0JAN7+AeDDiLnYPQAY/gDwVe/52DUAGP4AcF/POdktABj+APBcr3nZJQAY/gCwX4+52TwAGP4A8LrW89OfAQJAoKYBwNs/ABzXco42CwCGPwC8r9U8bRIADH8AOE+Lueo7AAAQ6PQA4O0fAM539nw9NQAY/gDQzplz9rQAYPgDQHtnzVvfAQCAQKcEAG//ANDPGXPXCQAABHo7AHj7B4D+3p2/bwUAwx8AxnlnDvsIAAACHQ4A3v4BYLyj89gJAAAEOhQAvP0DQB1H5rITAAAI9HIA8PYPAPW8Op+dAABAoJcCgLd/AKjrlTntBAAAAu0OAN7+AaC+vfPaCQAABNoVALz9A8A89sxtJwAAEOhpAPD2DwDzeTa/nQAAQCABAAACPQwAjv8BYF6P5rgTAAAIdDcAePsHgPndm+dOAAAgkAAAAIFuBgDH/wCwjltz3QkAAAQSAAAg0JcA4PgfANZzPd+dAABAIAEAAAIJAAAQ6KcA4PN/AFjX5znvBAAAAgkAABBIAACAQP8FAJ//A8D6LvPeCQAABBIAACCQAAAAgQQAAAj0bdt8ARAA0jgBAIBAAgAABBIAACCQAAAAgQQAAAgkAABAIAEAAAL94jcAACCPEwAACCQAAEAgAQAAAgkAABBIAACAQAIAAAQSAAAgkAAAAIEEAAAIJAAAQCABAAACCQAAEEgAAIBAAgAABBIAACCQAAAAgQQAAAgkAABAIAEAAAIJAAAQSAAAgEACAAAEEgAAIJAAAACBBAAACCQAAEAgAQAAAgkAABBIAACAQAIAAAQSAAAgkAAAAIEEAAAIJAAAQCABAAACCQAAEEgAAIBAAgAABBIAACCQAAAAgQQAAAgkAABAIAEAAAIJAAAQSAAAgEACAAAEEgAAIJAAAACBvo++ANjlr98e//v//uxzHbBt6pElfPvx6x8/Rl8EwZ410rNpzDyiHgkiANBX7wb7iObLtqlJYgkAtFepwd6j8WZRkyAA0MgMDfYejXdNahJ+IgBwjpmb6yMa79zUJdwlAHDcqs31Hk13DuoSdhEAeE1ac71H061FXf5DXfICAYD9NNnbNN0x1ONt6pGdBACe02if03T7UpPPqUmeEAC4TYM9RtNtS10eoy65QQDgZxrseTTdc6jJ86hJPhEA+Icm24aG+x512Ya6ZPO/AbJtmmxL1vY4a9eOtWVzApBNE+jHG9dr1GY/ajOWAJBKgx1Ds31MXY6hLiMJAGk02Bo03J+pyxrUZRTfAUiiydbhWXywFnV4FlGcAKSwsetKfetSk3Wl1mQYJwAJNNraEp9P4j3PxPOJ4ARgZTbxXFLeutTlXFLqMpATgFVpsvNJeGYJ97gaz2xZTgBWY7POb9U3LrU5v1VrM5QTgJVosGtY8TmueE+JPMelOAFYhY25ptnfuNTlmmavS7ZtcwKwBk12XTM/25mvncc82yUIALOzEdc34zOe8Zp5jWc8PQFgZjYgMJIeNDUBYFY2XpaZnvdM18r7PO9pCQAwixka7QzXCGzbJgDMSZPNVfnZV7422vLspyQAzMZGo2INVLwm+lID0/k++gLYyeYCqrv0Kb8TMAUnADMw/LlWqSYqXQs1qIkpCAAwqwpNtsI1AIcIANVpsDwysj7UJo+oj/IEgMpsIGBmelhpAgDMbkST1dhhegJAVRosr+hZL2qTV6iXsgSAimwYjuhRN2qTI9RNSQIAAAQSAKqRlHlHy/pRm7xD/ZQjAFRigwAr0+NKEQBgNS2arMYNyxEAqtBgOdOZ9aQ2OZN6KkMAAIBAAkAFEjEtnFFXapMW1FUJAgAABBIARpOEaemd+lKbtKS+hhMAACCQADCSBEwPR+pMbdKDOhtKAACAQALAKJIvPb1Sb2qTntTbMAIAAAQSAEaQeBlhT92pTUZQd0MIAAAQSADoTdIF+Epv7E4AgCSPmqwGDFEEAAAIJAD05A2LCm7VodqkAnXYlQAAAIEEAAAIJAD04miLSj7Xo9qkEvXYjQAAAIEEAAAIJAD04EgLYD89swsBAAACfR99AcAg3rIgmhMAAAgkAABAIAEAAAIJAAAQSABozRetAF6ndzYnAABAIAEAAAIJAAAQSAAAgEACAAAEEgAAIJAAAACBBAAACCQAAEAgAQAAAgkAANTk54CbEgAAIJAAAACBBAAAavrfn6OvYGkCAAAEEgAAIJAAAACBBAAACCQAAEAgAQAAAgkAABBIAACAQAIAAAQSAFrzS1YAr9M7mxMAACCQAAAAgQQAAAgkAABAIAEAAAIJAAAQSADowZ+zAOynZ3YhAABAIAEAAAIJAL040gJ4Tq/sRgAAgEACAAAEEgAAIJAA0JPPtgDu0yO7EgAAIJAA0JuEC/CV3tidAAAAgQSAESRdgA964hACAAAEEgAAIJAAMIojLwC9cCABAAACCQAjSb5AMj1wKAEAAAIJAKNJwEAivW84AQAAAgkAABBIAKjAURiQRM8rQQAAgEACQBUSMZBArytDAACAQAJAJZIxsDI9rhQBAAACCQDVSMjAivS2cgQAAAgkAFQkKQMr0dNKEgCqsmGAFehlZQkAABBIAKhMcgZmpoeVJgBUZwMBM9K7yhMAACCQADADSRqYiZ41BQEAAAIJALOQqIEZ6FXTEABmYmMBlelRUxEAZmODARXpTdMRAGZkowGV6ElTEgAAIJAAMCuJG6hAL5qWADAzGw8YSQ+amgAAAIEEgNlJ4MAIes/0BAAACCQArEASB3rSc5YgAKzChgR60GuWIQCsxMYEWtJjliIArMYGBVrQW5YjAKzIRgXOpKcsSQBYlQ0LnEEvWZYAsDIbF3iHHrI0AWB1NjBwhN6xPAEggY0MvELPiCAApLChgT30ihgCAAAEEgCSSPbAI3pEFAEAAAIJAGkkfOAWvSGOAJDIRgc+0xMiCQCpbHhg2/SCYAJAMhsfsukB0QSAdBoAZLL34wkAaASQxp5nEwC40BAgg73Ov76PvgAKuTSGv34bex3A+Qx+rjgB4CuNAtZiT3ODAMBtGgaswV7mDgGA+zQOmJs9zAMCAI9pIDAne5cnBACe00hgLvYsOwgA7KOhwBzsVXYSANhPY4Ha7FFeIADwGg0GarI3eZEAwOs0GqjFnuQAAYBjNByowV7kIAGA4zQeGMse5A0CAO/RgGAMe483CQC8TyOCvuw5TiAAcA4NCfqw1ziJ/w6Y8/jvhKEdg5+TOQHgfBoVnMueogEBgDY0LDiHvUQjAgDtaFzwHnuIhgQA2tLA4Bh7h8YEANrTyOA19gwdCAD0oaHBPvYKnQgA9KOxwWP2CB0JAPSlwcFt9gad+SEg+vODQfDB4GcQJwCMo/GRzh5gIAGAsTRAUql9BhMAGE8jJI2apwABgBo0RFKodYoQAKhDY2R1apxC/BUAtfgLAVZk8FOQEwBq0jBZhVqmKAGAujROZqeGKUwAoDYNlFmpXYoTAKhPI2U2apYJCADMQUNlFmqVSQgAzENjpTo1ykQEAOaiwVKV2mQyAgDz0WipRk0yIT8ExJz8YBAVGPxMzAkAc9OAGUXtMTknAMzPaQA9GfwswgkA69CYaU2NsRABgLVo0LSitliMAMB6NGrOpqZYkADAmjRszqKWWJQAwLo0bt6lhliYvwJgbf5CgCMMfgI4ASCDhs5eaoUQAgA5NHaeUSMEEQDIosFzj9ogjABAHo2ea2qCQAIAmTR8LtQCoQQAcmn8qAGCCQBkMwByefaE8zsA4LcCshj8sG2bEwD4YDCszzOG/wgA8JkBsS7PFn4iAMA1g2I9nil8IQDALQbGOjxLuEkAgHsMjvl5hnCXAACPGCDz8uzgIQEAnjFI5uOZwVN+BwD28FsBczD4YTcnAPAKA6YuzwZeIgDAqwyaejwTeJkAAEcYOHV4FnCIAABHGTzjeQZwmAAA7zCAxrH28BYBAN5lEPVnzeFtAgCcwUDqx1rDKfwOAJzFbwW0ZfDDqZwAwNkMqvNZUzidAAAtGFjnsZbQhAAAAIEEAGjFm+v7rCE0IwBASwbYcdYOmhIAoDWD7HXWDJoTAKAHA20/awVdCADQi8H2nDWCbgQA6MmAu8/aQFcCAPRm0H1lTaA7AQBGMPA+WAsYQgCAUQw+awADCQAwUvIATL53KEAAgNESB2HiPUMxAgBUkDQQk+4VChMAACCQAABVJLwZJ9wjTOL76AsAPrkMyL9+G3sdZzP4oRwnAFDRSgNzpXuBhQgAUNUKg3OFe4BFCQBQ2cwDdOZrhwACAFRnkAIN/PLt79+/jb4IYDFCC5TnBABmYKACJxMAYBazhIBZrhPCCQDAeQx/mIYAADOpPGArXxvwhQAAs6k4aCteE/CQAAAzqjRwK10LsJsAALOqMHgrXANwyC/btm1+CwAAcnz7+/dvTgBgZiPfwL39w9QEAAAIJADA7Ea8iXv7h+kJALCCngPZ8Icl/BcAfBEQJtdjMBv+ML3LvHcCAACBBABYScs3dG//sBQBAAAC/RQAfA8AFtDiTd3bPyzh85x3AgArOnNgG/6wJAEAVnXG4Db8YVkCAAAE+hIAfA8AFvLOG7y3f1jK9Xx3AgCrOzLIDX9YngAAAIFuBgAfA8BiXnmj9/YPy7k1150AAEAgAQAAAt0NAD4GgMXsOdp3/A/LuTfPnQAAQKCHAcApACzm0Ru+t39YzqM57gQAAAIJAAAQ6GkA8DEALObWUb/jf1jOs/ntBAAAAu0KAE4BAGAee+a2EwBI9PnI3/E/RNodAJwCAEB9e+e1EwAACPRSAHAKAAB1vTKnnQAAQKCXA4BTAACo59X5/L3VhQDF+fY/RDv0EYBTAACo48hc9h0AAAh0OAA4BQCA8Y7OYycAABDorQDgFAAAxnlnDr99AiAEAEB/785fHwEAQKBTAoBTAADo54y56wQAAAKdFgCcAgBAe2fN21NPAIQAAGjnzDl7+kcAQgAAnO/s+eo7AAAQqEkAcAoAAOdpMVebnQAIAQDwvlbztOlHAEIAABzXco76DgAABGoeAJwCAMDrWs/PLicAQgAA7Ndjbnb7CEAIAIDnes3Lrt8BEAIA4L6ec7L7lwCFAAD4qvd8HPJXAEIAAHwYMRf9GSAABBoWAJwCAMC4eTj0BEAIACDZyDk4/CMAIQCARKPn3/AAsG3jFwEAeqow94ZfwLUfv/7xY/Q1AEALFQb/RYkTgM8qLQ4AnKXafCsXALat3iIBwDsqzrWSAWDbai4WALyq6jwrGwC2re6iAcAeledY6QCwbbUXDwDuqT6/Sl/cNX8hAEB11Qf/RfkTgM9mWVQAMs00p6YKANs21+ICkGO2+TTVxV7zkQAAo802+C+mOwH4bNZFB2ANM8+hqQPAts29+ADMa/b5M/XFX/ORAACtzT74L5a4iWuCAABnW2XwX0z/EcAtqz0kAMZaca4sd0PXnAYAcNSKg/9i2Ru7JggAsNfKg/9i+Ru8JggAcE/C4L+IudFrggAAF0mD/yLuhq8JAgC5Egf/ReyNXxMEAHIkD/6L+AW4JggArMvg/2AhHhAGAOZn6N9mUXYQBADmY/A/ZnFeJAwA1GXo72eh3iAMAIxn6B9j0U4kEAC0Z+CfwyI2JBAAvM/Ab8OidiYUANxn2Pfzf32zOqvmV8rLAAAAAElFTkSuQmCC">
+<meta name="apple-mobile-web-app-title" content="콩닥케어">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:#e8e8e8}
+body{font-family:'Noto Sans KR',sans-serif;display:flex;justify-content:center;align-items:center}
+:root{
+  --pink:#FF6B8A;--pink-light:#FFE4EC;--pink-mid:#FFB3C6;
+  --red:#FF4D6D;--bg:#FFF8FA;--white:#FFFFFF;
+  --tx:#2D2D2D;--tx2:#666;--tx3:#AAA;
+  --border:#F0D8E0;--gray:#F7F0F2;--gray2:#EDE0E5;
+  --green:#52C87A;--blue:#5B8DEF;--yellow:#FFD166;--purple:#C77DFF;
+}
+.phone{width:390px;height:806px;background:var(--bg);position:relative;overflow:hidden;border-radius:48px;box-shadow:0 0 0 2px #ccc,0 40px 80px rgba(0,0,0,.25);}
+.screen{position:absolute;inset:0;display:flex;flex-direction:column;opacity:0;pointer-events:none;visibility:hidden;transition:opacity .25s,visibility .25s}
+.screen.active{opacity:1;pointer-events:auto;visibility:visible}
+.scroll-area{flex:1;overflow-y:auto;scrollbar-width:none}
+.scroll-area::-webkit-scrollbar{display:none}
+
+/* ── 스플래시 ── */
+#screen-splash{background:linear-gradient(160deg,#FFE4EC 0%,#FFF0F5 50%,#FFE8F0 100%);justify-content:center;align-items:center}
+.splash-content{display:flex;flex-direction:column;align-items:center;gap:24px}
+.heart-main{font-size:80px;animation:heartbeat 0.8s ease-in-out infinite;filter:drop-shadow(0 4px 12px rgba(255,107,138,.4))}
+@keyframes heartbeat{0%,100%{transform:scale(1)}14%{transform:scale(1.18)}28%{transform:scale(1)}42%{transform:scale(1.12)}70%{transform:scale(1)}}
+.splash-title{font-size:36px;font-weight:900;color:var(--red);letter-spacing:-.02em;text-align:center}
+.splash-sub{font-size:16px;color:var(--tx2);font-weight:500;text-align:center;line-height:1.6}
+.splash-dots{display:flex;gap:8px;margin-top:8px}
+.splash-dot{width:8px;height:8px;border-radius:50%;background:var(--pink-mid);animation:dotPulse 1.2s ease-in-out infinite}
+.splash-dot:nth-child(1){animation-delay:0s}
+.splash-dot:nth-child(2){animation-delay:.2s;background:var(--pink)}
+.splash-dot:nth-child(3){animation-delay:.4s;background:var(--red)}
+@keyframes dotPulse{0%,100%{transform:scale(1);opacity:.5}50%{transform:scale(1.4);opacity:1}}
+
+/* ── 홈 ── */
+#screen-home{background:var(--bg)}
+.home-header{padding:52px 22px 20px;background:linear-gradient(160deg,#FFE4EC,#FFF8FA);flex-shrink:0;position:relative;overflow:hidden}
+.home-header::after{content:'💗';font-size:80px;opacity:.08;position:absolute;right:-10px;top:30px}
+.home-header-top{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.home-logo{font-size:28px}
+.home-title{font-size:26px;font-weight:900;color:var(--red)}
+.home-subtitle{font-size:14px;color:var(--tx2);font-weight:500;line-height:1.5}
+.cat-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:20px 22px 10px}
+.cat-card{border-radius:20px;padding:20px 16px;cursor:pointer;position:relative;overflow:hidden;border:1.5px solid transparent;box-shadow:0 4px 14px rgba(0,0,0,.07);transition:transform .12s}
+.cat-card:active{transform:scale(.95)}
+.cat-icon{font-size:30px;margin-bottom:8px}
+.cat-name{font-size:14px;font-weight:900;line-height:1.35}
+.cat-count{font-size:12px;font-weight:600;margin-top:5px;opacity:.75}
+.cat-deco{position:absolute;bottom:-8px;right:-8px;font-size:44px;opacity:.12;line-height:1}
+.cat-0{background:linear-gradient(135deg,#FFE4EC,#FFD0E2);border-color:#FFB3C6}.cat-0 .cat-name{color:#C42B5A}.cat-0 .cat-count{color:#E05580}
+.cat-1{background:linear-gradient(135deg,#FFF0D6,#FFE3B3);border-color:#FFD08A}.cat-1 .cat-name{color:#8A5A00}.cat-1 .cat-count{color:#B87A00}
+.cat-2{background:linear-gradient(135deg,#E8F5FF,#D0EAFF);border-color:#A8D5FF}.cat-2 .cat-name{color:#1A5CA0}.cat-2 .cat-count{color:#2C7ACC}
+.cat-3{background:linear-gradient(135deg,#F0FFE8,#DCFFCC);border-color:#B8EEA0}.cat-3 .cat-name{color:#2A7A00}.cat-3 .cat-count{color:#3C9A00}
+.cat-4{background:linear-gradient(135deg,#FFF0E8,#FFD8C0);border-color:#FFBFA0}.cat-4 .cat-name{color:#8A3A00}.cat-4 .cat-count{color:#C05A00}
+.community-banner{margin:4px 22px 14px;background:linear-gradient(120deg,var(--red),#FF8FAA);border-radius:18px;padding:18px 16px;display:flex;align-items:center;gap:14px;cursor:pointer;box-shadow:0 4px 14px rgba(255,77,109,.25);transition:transform .1s}
+.community-banner:active{transform:scale(.97)}
+.cb-icon{font-size:34px;flex-shrink:0}
+.cb-title{font-size:16px;font-weight:900;color:#fff}
+.cb-label{font-size:12px;font-weight:700;color:rgba(255,255,255,.8);margin-bottom:3px}
+.cb-arrow{margin-left:auto;font-size:20px;color:rgba(255,255,255,.8)}
+
+/* ── 네비 ── */
+.bottom-nav{position:absolute;bottom:0;left:0;right:0;height:72px;background:var(--white);border-top:1.5px solid var(--border);display:flex;z-index:100}
+.nav-btn{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:none;background:transparent;cursor:pointer;color:var(--tx3);font-family:inherit;font-size:9px;font-weight:700;transition:color .15s,transform .08s}
+.nav-btn:active{transform:scale(.9)}
+.nav-btn.active{color:var(--red)}
+.nav-icon{font-size:20px}
+
+/* ── FAQ 공통 ── */
+.sub-topbar{padding:52px 20px 16px;display:flex;align-items:center;gap:12px;flex-shrink:0}
+.back-btn{width:38px;height:38px;background:var(--white);border:1.5px solid var(--border);border-radius:12px;font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--tx);box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.sub-title{font-size:21px;font-weight:900;color:var(--tx);flex:1}
+.faq-banner{margin:0 20px 16px;border-radius:18px;padding:16px 18px;display:flex;align-items:center;gap:12px;flex-shrink:0}
+.faq-banner-icon{font-size:32px}
+.faq-banner-text{font-size:15px;font-weight:900;color:#fff;line-height:1.4}
+.faq-list{padding:0 20px 20px}
+.faq-item{background:var(--white);border-radius:16px;border:1.5px solid var(--border);margin-bottom:10px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.faq-item.open{box-shadow:0 4px 16px rgba(255,77,109,.12);border-color:var(--pink-mid)}
+.faq-q{padding:16px 18px;display:flex;align-items:flex-start;gap:12px;cursor:pointer}
+.faq-q-badge{width:24px;height:24px;border-radius:8px;background:var(--pink-light);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;color:var(--red);flex-shrink:0;margin-top:1px}
+.faq-q-text{font-size:15px;font-weight:700;color:var(--tx);flex:1;line-height:1.5}
+.faq-q-arrow{font-size:16px;color:var(--tx3);flex-shrink:0;transition:transform .25s;margin-top:2px}
+.faq-item.open .faq-q-arrow{transform:rotate(180deg)}
+.faq-a{display:none;padding:14px 18px 16px 54px;font-size:14px;color:var(--tx2);line-height:1.7;font-weight:500;border-top:1px solid var(--pink-light)}
+.faq-item.open .faq-a{display:block}
+
+/* 응급상황 카드 */
+.emergency-card{background:#fff;border-radius:18px;margin:0 20px 16px;padding:18px;flex-shrink:0;border:1.5px solid var(--border);box-shadow:0 3px 12px rgba(0,0,0,.06)}
+.emergency-title{font-size:16px;font-weight:900;color:var(--tx);margin-bottom:12px}
+.emergency-item{display:flex;gap:10px;margin-bottom:10px;align-items:flex-start}
+.emergency-num{width:22px;height:22px;border-radius:50%;background:var(--pink-light);font-size:12px;font-weight:900;color:var(--red);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.emergency-text{font-size:13px;color:var(--tx);font-weight:600;line-height:1.55;flex:1}
+.emergency-item:last-child{margin-bottom:0}
+
+/* ── 커뮤니티 ── */
+#screen-community{background:var(--bg)}
+.comm-header{padding:52px 22px 20px;background:linear-gradient(160deg,#FFE4EC,#FFF8FA);flex-shrink:0}
+.comm-greeting{font-size:14px;color:var(--tx2);font-weight:500;margin-bottom:4px}
+.comm-title{font-size:24px;font-weight:900;color:var(--tx)}
+.comm-sub{font-size:14px;color:var(--tx3);font-weight:500;margin-top:4px}
+.comm-section-label{font-size:13px;font-weight:900;color:var(--tx3);letter-spacing:.06em;padding:0 22px;margin-bottom:10px;margin-top:16px}
+.comm-links{padding:0 22px;display:flex;flex-direction:column;gap:10px}
+.comm-link-card{background:var(--white);border-radius:18px;border:1.5px solid var(--border);padding:16px 18px;display:flex;align-items:center;gap:14px;cursor:pointer;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.06);transition:transform .1s}
+.comm-link-card:active{transform:scale(.97)}
+.comm-link-icon{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0}
+.comm-link-body{flex:1}
+.comm-link-tag{font-size:11px;font-weight:900;letter-spacing:.05em;margin-bottom:3px}
+.comm-link-title{font-size:14px;font-weight:900;color:var(--tx);line-height:1.35}
+.comm-link-url{font-size:11px;color:var(--tx3);font-weight:500;margin-top:2px}
+.comm-link-arrow{font-size:18px;color:var(--tx3);flex-shrink:0}
+.baby-illust{text-align:center;padding:16px 22px 10px}
+.baby-illust-inner{background:linear-gradient(160deg,#FFF0F5,#FFE8F2);border-radius:24px;padding:20px;border:1.5px solid var(--pink-light)}
+
+/* ── 영상 ── */
+#screen-videos{background:var(--bg)}
+.video-header{padding:52px 22px 20px;background:linear-gradient(160deg,#FFE4EC,#FFF8FA);flex-shrink:0}
+.video-list{padding:0 22px;display:flex;flex-direction:column;gap:14px}
+.video-card{background:var(--white);border-radius:20px;border:1.5px solid var(--border);overflow:hidden;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.07);transition:transform .1s;text-decoration:none;display:block}
+.video-card:active{transform:scale(.97)}
+.video-thumb{height:110px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.video-thumb-bg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:50px;opacity:.15}
+.video-play-btn{width:50px;height:50px;border-radius:50%;background:rgba(255,77,109,.9);display:flex;align-items:center;justify-content:center;font-size:20px;color:#fff;z-index:1;box-shadow:0 4px 14px rgba(255,77,109,.5)}
+.video-info{padding:12px 16px}
+.video-num{font-size:11px;font-weight:900;color:var(--red);letter-spacing:.06em;margin-bottom:4px}
+.video-title{font-size:15px;font-weight:900;color:var(--tx);line-height:1.4}
+.video-desc{font-size:12px;color:var(--tx3);font-weight:500;margin-top:3px}
+
+/* ── 기록 탭 ── */
+#screen-records{background:var(--bg)}
+.records-header{padding:44px 22px 10px;background:linear-gradient(160deg,#FFE4EC,#FFF8FA);flex-shrink:0}
+.records-header-title{font-size:24px;font-weight:900;color:var(--tx)}
+.records-header-sub{font-size:13px;color:var(--tx3);font-weight:500;margin-top:4px}
+.records-tabs{display:flex;gap:8px;padding:14px 16px 0;flex-shrink:0}
+.rec-tab{flex:1;padding:9px 0;border-radius:12px;border:1.5px solid var(--border);background:var(--white);font-size:13px;font-weight:700;color:var(--tx3);cursor:pointer;text-align:center;transition:all .15s;font-family:inherit}
+.rec-tab.active{background:var(--red);border-color:var(--red);color:#fff}
+
+/* 캘린더 */
+.cal-wrap{margin:8px 16px 0;background:var(--white);border-radius:16px;border:1.5px solid var(--border);overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.06)}
+.cal-nav{display:flex;align-items:center;justify-content:space-between;padding:8px 14px 4px}
+.cal-nav-btn{width:28px;height:28px;border-radius:8px;background:var(--gray);border:none;cursor:pointer;font-size:16px;font-weight:900;color:var(--tx);display:flex;align-items:center;justify-content:center}
+.cal-nav-btn:active{background:var(--pink-light)}
+.cal-month{font-size:14px;font-weight:900;color:var(--tx)}
+.cal-dow{display:grid;grid-template-columns:repeat(7,1fr);padding:0 6px 2px}
+.cal-dow-cell{text-align:center;font-size:10px;font-weight:900;color:var(--tx3);padding:2px 0}
+.cal-dow-cell:first-child{color:#FF4D6D}
+.cal-dow-cell:last-child{color:#5B8DEF}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);padding:0 6px 6px;gap:1px}
+.cal-day{height:34px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:8px;cursor:pointer;gap:1px;transition:background .1s}
+.cal-day:active{background:var(--pink-light)!important}
+.cal-day-num{font-size:11px;font-weight:700;color:var(--tx);line-height:1}
+.cal-day.sun .cal-day-num{color:#FF4D6D}
+.cal-day.sat .cal-day-num{color:#5B8DEF}
+.cal-day.today .cal-day-num{background:var(--red);color:#fff;width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px}
+.cal-day.selected{background:var(--pink-light)}
+.cal-day.selected .cal-day-num{color:var(--red);font-weight:900}
+.cal-day.other-month .cal-day-num{color:var(--tx3);opacity:.4}
+.cal-day-dots{display:flex;gap:2px;justify-content:center;min-height:4px}
+.cal-dot{width:3px;height:3px;border-radius:50%}
+.cal-dot-symptom{background:var(--red)}
+.cal-dot-clinic{background:var(--blue)}
+.cal-dot-feed{background:var(--green)}
+.cal-dot-weight{background:var(--purple)}
+.cal-day.clinic-day{background:#EEF4FF}
+.cal-day.clinic-day .cal-day-num{color:var(--blue);font-weight:900}
+
+/* 선택 날짜 패널 */
+.diary-day-panel{margin:10px 16px 0;background:var(--white);border-radius:20px;border:1.5px solid var(--border);overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.06)}
+.ddp-header{padding:12px 16px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border)}
+.ddp-date{font-size:14px;font-weight:900;color:var(--tx)}
+.ddp-badges{display:flex;gap:6px;flex-wrap:wrap}
+.ddp-badge-clinic{font-size:11px;font-weight:900;padding:3px 9px;border-radius:100px;background:#EEF4FF;color:var(--blue);border:1px solid #C0D4FF}
+.ddp-badge-add{font-size:11px;font-weight:900;padding:3px 9px;border-radius:100px;background:var(--pink-light);color:var(--red);border:1px solid var(--pink-mid);cursor:pointer}
+.ddp-badge-add:active{background:var(--pink-mid)}
+.ddp-body{padding:10px 16px 12px}
+.ddp-empty{font-size:14px;color:var(--tx3);font-weight:500;text-align:center;padding:8px 0}
+.symptom-entry{background:var(--gray);border-radius:12px;padding:10px 12px;margin-bottom:8px;position:relative}
+.symptom-entry:last-child{margin-bottom:0}
+.symptom-entry-chips{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:5px}
+.symptom-chip-display{font-size:11px;font-weight:700;padding:2px 7px;border-radius:100px;background:var(--pink-light);color:var(--red)}
+.symptom-entry-text{font-size:13px;color:var(--tx);line-height:1.5;font-weight:500;padding-right:26px}
+.symptom-entry-time{font-size:11px;color:var(--tx3);font-weight:600;margin-top:4px}
+.symptom-del{position:absolute;top:9px;right:9px;width:20px;height:20px;border-radius:50%;background:var(--gray2);border:none;cursor:pointer;font-size:11px;color:var(--tx3);display:flex;align-items:center;justify-content:center}
+.symptom-del:active{background:#FFCCD5;color:var(--red)}
+.clinic-set-row{display:flex;align-items:center;gap:8px;padding:9px 0 2px;border-top:1px solid var(--border);margin-top:8px}
+.clinic-set-label{font-size:13px;font-weight:700;color:var(--tx2);flex:1}
+.clinic-toggle{padding:5px 12px;border-radius:100px;border:none;cursor:pointer;font-size:12px;font-weight:900;transition:all .15s;font-family:inherit}
+.clinic-toggle.on{background:var(--blue);color:#fff}
+.clinic-toggle.off{background:var(--gray2);color:var(--tx3)}
+
+/* 수유/몸무게 요약 칩 */
+.day-summary-row{display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.day-summary-chip{display:flex;align-items:center;gap:5px;background:var(--gray);border-radius:10px;padding:7px 10px;font-size:12px;font-weight:700;color:var(--tx2)}
+.day-summary-chip span{font-size:13px;font-weight:900;color:var(--tx)}
+
+/* 범례 */
+.legend-row{display:flex;gap:12px;padding:6px 20px 0;flex-wrap:wrap}
+.legend-item{display:flex;align-items:center;gap:4px}
+.legend-dot{width:8px;height:8px;border-radius:50%}
+.legend-label{font-size:11px;color:var(--tx3);font-weight:600}
+
+/* 모달 공통 */
+.modal-overlay{display:none;position:absolute;inset:0;z-index:300;background:rgba(0,0,0,.45);backdrop-filter:blur(4px);align-items:flex-end;pointer-events:none}
+.modal-overlay.show{display:flex;animation:fadeIn .2s;pointer-events:auto}
+.modal-sheet{width:100%;background:var(--white);border-radius:24px 24px 0 0;padding:18px 20px 34px;animation:slideUp .3s cubic-bezier(.22,1,.36,1);max-height:88vh;overflow-y:auto}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes slideUp{from{transform:translateY(40px);opacity:0}to{transform:translateY(0);opacity:1}}
+.modal-handle{width:36px;height:4px;border-radius:100px;background:var(--gray2);margin:0 auto 14px}
+.modal-title{font-size:17px;font-weight:900;color:var(--tx);margin-bottom:4px}
+.modal-date-label{font-size:13px;color:var(--tx3);font-weight:600;margin-bottom:12px}
+.modal-section-label{font-size:12px;font-weight:900;color:var(--tx3);letter-spacing:.05em;margin:12px 0 7px}
+.symptom-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
+.symptom-chip{padding:6px 12px;border-radius:100px;border:1.5px solid var(--border);background:var(--white);font-size:12px;font-weight:700;color:var(--tx2);cursor:pointer;transition:all .12s}
+.symptom-chip.selected{background:var(--pink-light);border-color:var(--pink-mid);color:var(--red)}
+.symptom-chip:active{transform:scale(.94)}
+.modal-textarea{width:100%;min-height:64px;padding:10px;border-radius:10px;border:1.5px solid var(--border);background:var(--gray);font-size:13px;font-family:'Noto Sans KR',sans-serif;font-weight:500;color:var(--tx);resize:none;outline:none;line-height:1.55;transition:border-color .15s}
+.modal-textarea:focus{border-color:var(--pink-mid);background:var(--white)}
+.modal-input-row{display:flex;gap:8px;margin-bottom:4px}
+.modal-input-group{flex:1}
+.modal-input-label{font-size:12px;font-weight:700;color:var(--tx2);margin-bottom:5px}
+.modal-input{width:100%;padding:10px 12px;border-radius:10px;border:1.5px solid var(--border);background:var(--gray);font-size:14px;font-family:'Noto Sans KR',sans-serif;font-weight:700;color:var(--tx);outline:none;transition:border-color .15s}
+.modal-input:focus{border-color:var(--pink-mid);background:var(--white)}
+.modal-radio-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.modal-radio{padding:7px 14px;border-radius:100px;border:1.5px solid var(--border);background:var(--white);font-size:13px;font-weight:700;color:var(--tx2);cursor:pointer;transition:all .12s;font-family:inherit}
+.modal-radio.selected{background:#E8F5FF;border-color:#A8D5FF;color:var(--blue)}
+.modal-btns{display:flex;gap:10px;margin-top:14px}
+.modal-btn-cancel{flex:1;padding:13px;border-radius:12px;border:1.5px solid var(--border);background:var(--gray);font-size:14px;font-weight:700;color:var(--tx2);font-family:inherit;cursor:pointer}
+.modal-btn-save{flex:2;padding:13px;border-radius:12px;border:none;background:var(--red);font-size:14px;font-weight:900;color:#fff;font-family:inherit;cursor:pointer;box-shadow:0 4px 12px rgba(255,77,109,.3)}
+.modal-btn-save:active{transform:scale(.97)}
+
+/* 안내 토스트 */
+.info-toast{display:none;position:absolute;inset:0;z-index:400;background:rgba(0,0,0,.5);backdrop-filter:blur(4px);justify-content:center;align-items:center;padding:24px;pointer-events:none}
+.info-toast.show{display:flex;animation:fadeIn .2s;pointer-events:auto}
+.info-toast-box{background:var(--white);border-radius:20px;padding:22px 20px;max-width:320px;width:100%;box-shadow:0 8px 32px rgba(0,0,0,.18)}
+.info-toast-title{font-size:16px;font-weight:900;color:var(--tx);margin-bottom:12px}
+.info-toast-body{font-size:13px;color:var(--tx2);line-height:1.7;font-weight:500;margin-bottom:16px;white-space:pre-line}
+.info-toast-btns{display:flex;gap:8px}
+.info-toast-btn{flex:2;padding:13px;border-radius:12px;border:none;background:var(--red);font-size:14px;font-weight:900;color:#fff;font-family:inherit;cursor:pointer}
+.info-toast-skip{flex:1;padding:13px;border-radius:12px;border:1.5px solid var(--border);background:var(--gray);font-size:12px;font-weight:700;color:var(--tx3);font-family:inherit;cursor:pointer}
+
+/* 보고서 */
+#screen-report{background:var(--bg)}
+.report-topbar{padding:52px 20px 14px;display:flex;align-items:center;gap:12px;flex-shrink:0}
+.report-content{padding:0 20px 20px}
+.report-header-card{background:linear-gradient(120deg,#FF4D6D,#FF8FAA);border-radius:18px;padding:18px;margin-bottom:16px;color:#fff}
+.report-header-title{font-size:18px;font-weight:900;margin-bottom:4px}
+.report-header-period{font-size:13px;opacity:.85}
+.report-header-stats{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.report-stat{background:rgba(255,255,255,.2);border-radius:12px;padding:9px 12px;flex:1;min-width:60px}
+.report-stat-num{font-size:20px;font-weight:900}
+.report-stat-label{font-size:10px;opacity:.8;font-weight:600;margin-top:2px}
+.report-section-title{font-size:13px;font-weight:900;color:var(--tx3);letter-spacing:.06em;margin:14px 0 8px}
+.report-day-block{background:var(--white);border-radius:16px;border:1.5px solid var(--border);margin-bottom:10px;overflow:hidden}
+.report-day-header{padding:10px 16px;background:var(--gray);display:flex;align-items:center;gap:8px}
+.report-day-date{font-size:14px;font-weight:900;color:var(--tx)}
+.report-day-clinic-tag{font-size:11px;font-weight:900;padding:3px 8px;border-radius:100px;background:#EEF4FF;color:var(--blue)}
+.report-symptom-row{padding:9px 16px;border-bottom:1px solid var(--border);font-size:13px;color:var(--tx2);line-height:1.6;font-weight:500}
+.report-symptom-row:last-child{border-bottom:none}
+.report-symptom-chips-row{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:4px}
+.report-chip{font-size:11px;font-weight:700;padding:2px 7px;border-radius:100px;background:var(--pink-light);color:var(--red)}
+.report-feed-chip{font-size:11px;font-weight:700;padding:2px 7px;border-radius:100px;background:#E8F5FF;color:var(--blue)}
+.report-weight-chip{font-size:11px;font-weight:700;padding:2px 7px;border-radius:100px;background:#F5E8FF;color:var(--purple)}
+.report-empty{font-size:14px;color:var(--tx3);font-weight:500;text-align:center;padding:28px 0}
+.report-tip-box{background:var(--pink-light);border-radius:14px;padding:13px 16px;border:1px solid var(--pink-mid);margin-top:6px}
+.report-tip-text{font-size:13px;color:#C42B5A;font-weight:600;line-height:1.6}
+
+/* 차트 화면 */
+#screen-charts{background:var(--bg)}
+.charts-header{padding:52px 22px 16px;background:linear-gradient(160deg,#FFE4EC,#FFF8FA);flex-shrink:0}
+.charts-header-title{font-size:24px;font-weight:900;color:var(--tx)}
+.charts-header-sub{font-size:13px;color:var(--tx3);font-weight:500;margin-top:4px}
+.chart-block{margin:12px 16px 0;background:var(--white);border-radius:20px;border:1.5px solid var(--border);padding:18px;box-shadow:0 3px 12px rgba(0,0,0,.06)}
+.chart-title{font-size:14px;font-weight:900;color:var(--tx);margin-bottom:14px}
+.chart-canvas-wrap{position:relative;height:140px}
+canvas{width:100%!important;height:100%!important}
+.chart-empty{font-size:13px;color:var(--tx3);font-weight:500;text-align:center;padding:30px 0}
+.chart-legend{display:flex;gap:14px;margin-top:10px}
+.chart-legend-item{display:flex;align-items:center;gap:5px;font-size:11px;font-weight:600;color:var(--tx3)}
+.chart-legend-dot{width:10px;height:10px;border-radius:50%}
+
+/* 보고서 버튼 */
+.report-btn{margin:10px 16px 0;padding:14px 18px;background:linear-gradient(120deg,#5B8DEF,#88AAFF);border-radius:16px;border:none;cursor:pointer;display:flex;align-items:center;gap:12px;box-shadow:0 4px 14px rgba(91,141,239,.25);transition:transform .1s;width:calc(100% - 32px);font-family:inherit}
+.report-btn:active{transform:scale(.97)}
+.report-btn-icon{font-size:24px;flex-shrink:0}
+.report-btn-label{font-size:10px;font-weight:900;color:rgba(255,255,255,.8);letter-spacing:.05em;margin-bottom:2px}
+.report-btn-title{font-size:14px;font-weight:900;color:#fff}
+
+/* 출처 버튼 및 모달 */
+.source-btn{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:100px;border:1.5px solid #DDD;background:#F5F5F5;font-size:11px;font-weight:700;color:#888;cursor:pointer;font-family:inherit;margin:10px 20px 4px;transition:background .1s}
+.source-btn:active{background:#EAEAEA}
+.source-overlay{display:none;position:absolute;inset:0;z-index:350;background:rgba(0,0,0,.45);backdrop-filter:blur(4px);align-items:flex-end;pointer-events:none}
+.source-overlay.show{display:flex;animation:fadeIn .2s;pointer-events:auto}
+.source-sheet{width:100%;background:#fff;border-radius:24px 24px 0 0;padding:18px 20px 34px;max-height:75vh;overflow-y:auto;animation:slideUp .3s cubic-bezier(.22,1,.36,1)}
+.source-handle{width:36px;height:4px;border-radius:100px;background:#DDD;margin:0 auto 14px}
+.source-title{font-size:15px;font-weight:900;color:#2D2D2D;margin-bottom:14px}
+.source-item{padding:10px 0;border-bottom:1px solid #F0F0F0}
+.source-item:last-child{border-bottom:none}
+.source-pub{font-size:11px;font-weight:900;color:#888;margin-bottom:3px;letter-spacing:.02em}
+.source-name{font-size:13px;font-weight:700;color:#2D2D2D;line-height:1.4;margin-bottom:3px}
+.source-url{font-size:11px;color:#5B8DEF;font-weight:500;word-break:break-all;line-height:1.4}
+.source-close{width:100%;margin-top:14px;padding:12px;border-radius:12px;border:1.5px solid #DDD;background:#F5F5F5;font-size:14px;font-weight:700;color:#666;font-family:inherit;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="phone">
+
+<!-- 스플래시 -->
+<div id="screen-splash" class="screen active">
+  <div class="splash-content">
+    <div class="heart-main">❤️</div>
+    <div>
+      <div class="splash-title">콩닥케어</div>
+      <div class="splash-sub">우리 아기 심장수술 후<br>퇴원 케어 가이드</div>
+    </div>
+    <div class="splash-dots">
+      <div class="splash-dot"></div><div class="splash-dot"></div><div class="splash-dot"></div>
+    </div>
+  </div>
+</div>
+
+<!-- 홈 / FAQ 카테고리 -->
+<div id="screen-home" class="screen">
+  <div class="home-header">
+    <div class="home-header-top">
+      <div class="home-logo">💗</div>
+      <div class="home-title">콩닥케어</div>
+    </div>
+    <div class="home-subtitle">선천성 심장병 수술 후<br>집에서 꼭 알아야 할 것들을 알려드려요</div>
+  </div>
+  <div class="scroll-area" style="padding-bottom:80px">
+    <div class="cat-grid">
+      <div class="cat-card cat-0" onclick="openFAQ(0)">
+        <div class="cat-icon">🏥</div>
+        <div class="cat-name">수술 후<br>병원 방문</div>
+        <div class="cat-count">Q&A 4개</div>
+        <div class="cat-deco">🏥</div>
+      </div>
+      <div class="cat-card cat-1" onclick="openFAQ(1)">
+        <div class="cat-icon">🏠</div>
+        <div class="cat-name">수술 후<br>일상생활</div>
+        <div class="cat-count">Q&A 6개</div>
+        <div class="cat-deco">🏠</div>
+      </div>
+      <div class="cat-card cat-2" onclick="openFAQ(2)">
+        <div class="cat-icon">🩹</div>
+        <div class="cat-name">수술 후<br>흉터관리</div>
+        <div class="cat-count">Q&A 3개</div>
+        <div class="cat-deco">🩹</div>
+      </div>
+      <div class="cat-card cat-3" onclick="openFAQ(3)">
+        <div class="cat-icon">💡</div>
+        <div class="cat-name">심장병에<br>대한 오해</div>
+        <div class="cat-count">Q&A 3개</div>
+        <div class="cat-deco">💡</div>
+      </div>
+    </div>
+    <!-- 응급상황 배너 -->
+    <div style="margin:0 22px 12px">
+      <div onclick="openFAQ(4)" style="background:linear-gradient(120deg,#FF4D6D,#FF7A90);border-radius:18px;padding:16px 18px;display:flex;align-items:center;gap:14px;cursor:pointer;box-shadow:0 4px 14px rgba(255,77,109,.3)">
+        <div style="font-size:30px">🚨</div>
+        <div>
+          <div style="font-size:11px;font-weight:700;color:rgba(255,255,255,.8);margin-bottom:3px">EMERGENCY</div>
+          <div style="font-size:15px;font-weight:900;color:#fff">가정에서의 응급상황 안내</div>
+        </div>
+        <div style="margin-left:auto;font-size:20px;color:rgba(255,255,255,.8)">›</div>
+      </div>
+    </div>
+    <div class="community-banner" onclick="switchTab('community')">
+      <div class="cb-icon">👨‍👩‍👧</div>
+      <div>
+        <div class="cb-label">COMMUNITY</div>
+        <div class="cb-title">같은 경험을 가진<br>부모님들을 만나보세요</div>
+      </div>
+      <div class="cb-arrow">›</div>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ 상세 -->
+<div id="screen-faq" class="screen">
+  <div class="sub-topbar">
+    <button class="back-btn" onclick="goBackHome()">←</button>
+    <div class="sub-title" id="faq-title">자주 묻는 질문</div>
+  </div>
+  <div class="faq-banner" id="faq-banner">
+    <div class="faq-banner-icon" id="faq-banner-icon">🏥</div>
+    <div class="faq-banner-text" id="faq-banner-text">수술 후 병원 방문</div>
+  </div>
+  <div id="faq-emergency-card" style="display:none">
+    <div class="emergency-card">
+      <div class="emergency-title">🚨 이럴 때는 외래나 응급실에 방문하세요!</div>
+      <div class="emergency-item"><div class="emergency-num">1</div><div class="emergency-text">아이가 숨쉬기 힘들어하고 파래지는 경우</div></div>
+      <div class="emergency-item"><div class="emergency-num">2</div><div class="emergency-text">하루동안 체중이 30g 이상 감소하고 다음 날도 30g 이상 감소한 경우</div></div>
+      <div class="emergency-item"><div class="emergency-num">3</div><div class="emergency-text">24시간 동안 체중당 100ml 미만으로 섭취한 경우<br><span style="opacity:.8;font-size:12px">(예: 3kg 아기는 하루 최소 300ml 섭취해야 합니다)</span></div></div>
+      <div class="emergency-item"><div class="emergency-num">4</div><div class="emergency-text">아기가 배가 고프지 않은데도 자꾸 보채는 경우 → 수유 중단 후 응급 연락처로 연락</div></div>
+      <div class="emergency-item"><div class="emergency-num">5</div><div class="emergency-text">38도 이상의 발열</div></div>
+      <div class="emergency-item"><div class="emergency-num">6</div><div class="emergency-text">호흡 시 쇄골 위와 가슴이 쑥쑥 들어가거나 심하게 보채는 경우</div></div>
+      <div class="emergency-item"><div class="emergency-num">7</div><div class="emergency-text">수술 부위가 붉게 변하거나 고름이 보이는 경우</div></div>
+    </div>
+  </div>
+  <div class="scroll-area" style="padding-bottom:20px">
+    <div class="faq-list" id="faq-list"></div>
+    <button class="source-btn" onclick="openSourceModal()">📋 정보 출처 보기</button>
+  </div>
+</div>
+
+
+<!-- 커뮤니티 -->
+<div id="screen-community" class="screen">
+  <div class="comm-header">
+    <div class="comm-greeting">함께라면 더 든든해요 💗</div>
+    <div class="comm-title">커뮤니티</div>
+    <div class="comm-sub">같은 경험을 나누는 부모님들을 만나보세요</div>
+  </div>
+  <div class="scroll-area" style="padding-bottom:90px">
+    <div style="height:8px"></div>
+    <div class="comm-section-label" style="margin-top:8px">COMMUNITY &amp; INFO</div>
+    <div class="comm-links">
+      <a class="comm-link-card" href="https://m.cafe.daum.net/LoveHeart365/_rec" target="_blank">
+        <div class="comm-link-icon" style="background:#FFF0E8">☕</div>
+        <div class="comm-link-body">
+          <div class="comm-link-tag" style="color:#FF6B2B">카페</div>
+          <div class="comm-link-title">한국선천성심장병환우회 카페</div>
+          <div class="comm-link-url">m.cafe.daum.net/LoveHeart365</div>
+        </div>
+        <div class="comm-link-arrow">›</div>
+      </a>
+      <a class="comm-link-card" href="https://chdkorea.org/" target="_blank">
+        <div class="comm-link-icon" style="background:#FFE8EC">❤️</div>
+        <div class="comm-link-body">
+          <div class="comm-link-tag" style="color:#FF4D6D">공식</div>
+          <div class="comm-link-title">한국선천성심장병환우회 홈페이지</div>
+          <div class="comm-link-url">chdkorea.org</div>
+        </div>
+        <div class="comm-link-arrow">›</div>
+      </a>
+      <a class="comm-link-card" href="https://www.youtube.com/watch?v=iurFfReNr7s" target="_blank">
+        <div class="comm-link-icon" style="background:#FFE8E8">📹</div>
+        <div class="comm-link-body">
+          <div class="comm-link-tag" style="color:#FF2D2D">유튜브</div>
+          <div class="comm-link-title">선천성 심장병 아기 VLOG</div>
+          <div class="comm-link-url">복마니바다 TV</div>
+        </div>
+        <div class="comm-link-arrow">›</div>
+      </a>
+    </div>
+
+    <!-- 국가지원사업 안내 -->
+    <div class="comm-section-label">국가지원사업 안내</div>
+    <div class="comm-links">
+      <a class="comm-link-card" href="https://www.mohw.go.kr/menu.es?mid=a10711020200" target="_blank">
+        <div class="comm-link-icon" style="background:#E8F5FF">📋</div>
+        <div class="comm-link-body">
+          <div class="comm-link-tag" style="color:#1A5CA0">안내</div>
+          <div class="comm-link-title">선천성 이상아 의료비 지원사업 안내</div>
+          <div class="comm-link-url">mohw.go.kr</div>
+        </div>
+        <div class="comm-link-arrow">›</div>
+      </a>
+      <a class="comm-link-card" href="https://www.e-health.go.kr/gh/caSrvcGud/selectMdclSupGudInfo.do?heBiz=IM00001&menuId=200011" target="_blank">
+        <div class="comm-link-icon" style="background:#E8F5FF">🖊️</div>
+        <div class="comm-link-body">
+          <div class="comm-link-tag" style="color:#1A5CA0">신청</div>
+          <div class="comm-link-title">선천성 이상아 의료비 지원사업 신청 바로가기</div>
+          <div class="comm-link-url">e-health.go.kr</div>
+        </div>
+        <div class="comm-link-arrow">›</div>
+      </a>
+      <a class="comm-link-card" href="https://www.seogu.gwangju.kr/menu.es?mid=b30405040000" target="_blank">
+        <div class="comm-link-icon" style="background:#F0FFE8">🥗</div>
+        <div class="comm-link-body">
+          <div class="comm-link-tag" style="color:#2A7A00">지원</div>
+          <div class="comm-link-title">영유아 대상 영양플러스사업</div>
+          <div class="comm-link-url">seogu.gwangju.kr</div>
+        </div>
+        <div class="comm-link-arrow">›</div>
+      </a>
+    </div>
+
+    <div class="baby-illust">
+      <div class="baby-illust-inner">
+        <svg width="100%" height="140" viewBox="0 0 300 140" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="60" cy="120" rx="50" ry="16" fill="#FFE4EC" opacity=".6"/>
+          <ellipse cx="240" cy="115" rx="45" ry="14" fill="#FFE4EC" opacity=".6"/>
+          <ellipse cx="150" cy="105" rx="42" ry="30" fill="#FDBCB4"/>
+          <circle cx="150" cy="62" r="32" fill="#FDBCB4"/>
+          <circle cx="120" cy="66" r="8" fill="#F5A898"/>
+          <circle cx="180" cy="66" r="8" fill="#F5A898"/>
+          <ellipse cx="140" cy="58" rx="5" ry="6" fill="#3D2B1F"/>
+          <ellipse cx="160" cy="58" rx="5" ry="6" fill="#3D2B1F"/>
+          <circle cx="142" cy="56" r="1.8" fill="white"/>
+          <circle cx="162" cy="56" r="1.8" fill="white"/>
+          <ellipse cx="132" cy="68" rx="8" ry="5" fill="#FFB3B3" opacity=".6"/>
+          <ellipse cx="168" cy="68" rx="8" ry="5" fill="#FFB3B3" opacity=".6"/>
+          <path d="M 142 75 Q 150 82 158 75" stroke="#C47878" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <ellipse cx="107" cy="105" rx="13" ry="20" fill="#FDBCB4" transform="rotate(-15,107,105)"/>
+          <ellipse cx="193" cy="105" rx="13" ry="20" fill="#FDBCB4" transform="rotate(15,193,105)"/>
+          <circle cx="98" cy="120" r="9" fill="#FDBCB4"/>
+          <circle cx="202" cy="120" r="9" fill="#FDBCB4"/>
+          <path d="M 117 102 Q 150 97 183 102 L 190 138 Q 150 142 110 138 Z" fill="#FF8FAA"/>
+          <text x="150" y="127" text-anchor="middle" font-size="13" fill="white">💗</text>
+          <path d="M 128 42 Q 140 28 150 32 Q 160 26 172 38" stroke="#6B3A2A" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <text x="68" y="48" font-size="16" opacity=".8">💕</text>
+          <text x="212" y="44" font-size="14" opacity=".8">💗</text>
+        </svg>
+        <div style="font-size:15px;font-weight:700;color:var(--red);margin-top:4px">우리 아기 잘 이겨낼 수 있어요 💗</div>
+        <div style="font-size:13px;color:var(--tx3);font-weight:500;margin-top:4px">같은 경험을 가진 부모님들과 함께해요</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 영상 -->
+<div id="screen-videos" class="screen">
+  <div class="video-header">
+    <div style="font-size:13px;font-weight:700;color:var(--tx3);margin-bottom:4px">WATCH</div>
+    <div style="font-size:24px;font-weight:900;color:var(--tx)">교육 영상</div>
+    <div style="font-size:14px;color:var(--tx3);font-weight:500;margin-top:4px">심장 수술 후 도움이 되는 영상들이에요</div>
+  </div>
+  <div class="scroll-area" style="padding-bottom:90px">
+    <div style="height:16px"></div>
+    <div class="video-list">
+      <a class="video-card" href="https://www.youtube.com/watch?v=_GmVl3Ihh_o" target="_blank">
+        <div class="video-thumb" style="background:linear-gradient(135deg,#FFE4EC,#FFB3C6)">
+          <div class="video-thumb-bg">❤️</div>
+          <div class="video-play-btn">▶</div>
+        </div>
+        <div class="video-info">
+          <div class="video-num">VIDEO 01</div>
+          <div class="video-title">선천성 심장병의 모든 것</div>
+          <div class="video-desc">퇴원 후 집에서 알아야 할 기본 케어</div>
+        </div>
+      </a>
+      <a class="video-card" href="https://www.youtube.com/watch?v=qVG_MwpgG0g" target="_blank">
+        <div class="video-thumb" style="background:linear-gradient(135deg,#FFF0D6,#FFD08A)">
+          <div class="video-thumb-bg">🫀</div>
+          <div class="video-play-btn">▶</div>
+        </div>
+        <div class="video-info">
+          <div class="video-num">VIDEO 02</div>
+          <div class="video-title">심실중격결손에 대해 알아봐요</div>
+          <div class="video-desc">VSD의 원인, 증상, 치료 방법 안내</div>
+        </div>
+      </a>
+      <a class="video-card" href="https://www.youtube.com/watch?v=ZPBE5bIWCls" target="_blank">
+        <div class="video-thumb" style="background:linear-gradient(135deg,#F0FFE8,#CCEEAA)">
+          <div class="video-thumb-bg">🏃</div>
+          <div class="video-play-btn">▶</div>
+        </div>
+        <div class="video-info">
+          <div class="video-num">VIDEO 03</div>
+          <div class="video-title">선천성 심장병 아이 운동해도 되나요?</div>
+          <div class="video-desc">수술 후 활동과 운동에 대한 궁금증 해결</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- 기록 탭 (증상일지 + 수유/몸무게 + 차트 + 보고서) -->
+<div id="screen-records" class="screen">
+  <div class="records-header">
+    <div style="font-size:13px;font-weight:700;color:var(--tx3);margin-bottom:4px">RECORDS</div>
+    <div class="records-header-title">📋 기록</div>
+    <div class="records-header-sub">증상, 수유량, 몸무게를 날짜별로 기록해요</div>
+  </div>
+  <div class="records-tabs">
+    <button class="rec-tab active" id="rtab-diary" onclick="switchRecTab('diary')">📋 기록</button>
+    <button class="rec-tab" id="rtab-chart" onclick="switchRecTab('chart')">📈 그래프</button>
+    <button class="rec-tab" id="rtab-report" onclick="switchRecTab('report')">📄 보고서</button>
+  </div>
+
+  <!-- 범례 공통 -->
+  <div class="legend-row" id="rec-legend">
+    <div class="legend-item"><div class="legend-dot" style="background:var(--red)"></div><span class="legend-label">증상</span></div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--green)"></div><span class="legend-label">수유</span></div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--purple)"></div><span class="legend-label">몸무게</span></div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--blue)"></div><span class="legend-label">외래</span></div>
+  </div>
+
+  <!-- 캘린더 공통 -->
+  <div class="cal-wrap" id="rec-cal">
+    <div class="cal-nav">
+      <button class="cal-nav-btn" onclick="calMove(-1)">‹</button>
+      <div class="cal-month" id="cal-month-label">2026년 6월</div>
+      <button class="cal-nav-btn" onclick="calMove(+1)">›</button>
+    </div>
+    <div class="cal-dow">
+      <div class="cal-dow-cell">일</div><div class="cal-dow-cell">월</div>
+      <div class="cal-dow-cell">화</div><div class="cal-dow-cell">수</div>
+      <div class="cal-dow-cell">목</div><div class="cal-dow-cell">금</div>
+      <div class="cal-dow-cell">토</div>
+    </div>
+    <div class="cal-grid" id="cal-grid"></div>
+  </div>
+
+  <!-- 날짜 패널 (통합: 증상+수유+몸무게) -->
+  <div class="scroll-area" style="padding-bottom:80px" id="rec-scroll-diary">
+    <div class="diary-day-panel">
+      <div class="ddp-header">
+        <div class="ddp-date" id="ddp-date">날짜를 선택하세요</div>
+        <div class="ddp-badges" id="ddp-badges"></div>
+      </div>
+      <div class="ddp-body" id="ddp-body">
+        <div class="ddp-empty">날짜를 눌러 기록을 확인하세요</div>
+      </div>
+    </div>
+    <div style="height:10px"></div>
+  </div>
+
+  <!-- 그래프 탭 -->
+  <div class="scroll-area" style="padding-bottom:80px;display:none" id="rec-scroll-chart">
+    <div class="chart-block">
+      <div class="chart-title">⚖️ 몸무게 변화 (kg)</div>
+      <div class="chart-canvas-wrap"><canvas id="chart-weight"></canvas></div>
+      <div class="chart-legend">
+        <div class="chart-legend-item"><div class="chart-legend-dot" style="background:var(--purple)"></div>몸무게</div>
+      </div>
+    </div>
+    <div class="chart-block">
+      <div class="chart-title">🍼 일일 수유량 (cc)</div>
+      <div class="chart-canvas-wrap"><canvas id="chart-feed"></canvas></div>
+      <div class="chart-legend">
+        <div class="chart-legend-item"><div class="chart-legend-dot" style="background:var(--green)"></div>수유량 (cc)</div>
+      </div>
+    </div>
+    <div style="height:10px"></div>
+  </div>
+
+  <!-- 보고서 탭 (인라인) -->
+  <div class="scroll-area" style="padding-bottom:80px;display:none" id="rec-scroll-report">
+    <div style="padding:10px 16px 0" id="report-inline-area"></div>
+    <div style="height:10px"></div>
+  </div>
+</div>
+
+<!-- 보고서 화면 -->
+<div id="screen-report" class="screen">
+  <div class="report-topbar">
+    <button class="back-btn" onclick="closeReport()">←</button>
+    <div class="sub-title">병원 방문용 보고서</div>
+  </div>
+  <div class="scroll-area" style="padding-bottom:20px">
+    <div class="report-content">
+      <div id="report-header-area"></div>
+      <div class="report-section-title">📅 날짜별 기록</div>
+      <div id="report-body"></div>
+      <div class="report-tip-box" style="margin-top:8px">
+        <div class="report-tip-text">💡 이 보고서를 의사 선생님께 보여드리면<br>더 정확한 진료에 도움이 돼요</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 증상 기록 모달 -->
+<div class="modal-overlay" id="memo-modal">
+  <div class="modal-sheet">
+    <div class="modal-handle"></div>
+    <div class="modal-title">증상 기록</div>
+    <div class="modal-date-label" id="modal-date-label">날짜</div>
+    <div class="modal-section-label">SYMPTOMS</div>
+    <div class="symptom-chips" id="symptom-chips">
+      <div class="symptom-chip" onclick="toggleChip(this)">😮‍💨 숨참</div>
+      <div class="symptom-chip" onclick="toggleChip(this)">🫁 헐떡임</div>
+      <div class="symptom-chip" onclick="toggleChip(this)">🍼 수유 어려움</div>
+      <div class="symptom-chip" onclick="toggleChip(this)">😰 땀 많이 남</div>
+      <div class="symptom-chip" onclick="toggleChip(this)">🔵 입술 파래짐</div>
+      <div class="symptom-chip" onclick="toggleChip(this)">😴 기력 없음</div>
+      <div class="symptom-chip" onclick="toggleChip(this)">🌡️ 열</div>
+      <div class="symptom-chip" onclick="toggleChip(this)">😭 많이 울음</div>
+      <div class="symptom-chip" onclick="toggleChip(this)">🍽️ 식욕 저하</div>
+      <div class="symptom-chip" onclick="toggleChip(this)">😖 보챔</div>
+    </div>
+    <textarea class="modal-textarea" id="modal-textarea" placeholder="직접 증상을 적어주세요 (선택사항)&#10;예) 오전에 수유 중 숨차하더니 잠깐 쉬고 먹었어요"></textarea>
+    <div class="modal-btns">
+      <button class="modal-btn-cancel" onclick="closeMemoModal()">취소</button>
+      <button class="modal-btn-save" onclick="saveMemo()">저장하기 💗</button>
+    </div>
+  </div>
+</div>
+
+<!-- 수유 기록 모달 -->
+<div class="modal-overlay" id="feed-modal">
+  <div class="modal-sheet">
+    <div class="modal-handle"></div>
+    <div class="modal-title">🍼 수유 기록</div>
+    <div class="modal-date-label" id="feed-modal-date">날짜</div>
+    <div class="modal-section-label">수유 방법</div>
+    <div class="modal-radio-row" id="feed-type-row">
+      <button class="modal-radio selected" onclick="selectFeedType(this,'bottle')">젖병 수유</button>
+      <button class="modal-radio" onclick="selectFeedType(this,'breast')">모유 직접 수유</button>
+    </div>
+    <div id="feed-bottle-fields">
+      <div class="modal-section-label">수유량 (cc)</div>
+      <input class="modal-input" id="feed-amount" type="number" placeholder="예) 80" min="0" max="999">
+      <div class="modal-section-label">아기 반응</div>
+      <div class="modal-radio-row" id="feed-reaction-row">
+        <button class="modal-radio selected" onclick="selectReaction(this,'잘 먹음')">✅ 잘 먹음</button>
+        <button class="modal-radio" onclick="selectReaction(this,'토함')">🤮 토함</button>
+        <button class="modal-radio" onclick="selectReaction(this,'먹다 남김')">🍼 먹다 남김</button>
+      </div>
+    </div>
+    <div id="feed-breast-fields" style="display:none">
+      <div class="modal-section-label">수유 횟수</div>
+      <input class="modal-input" id="feed-count" type="number" placeholder="예) 1" min="1" max="20">
+    </div>
+    <div class="modal-btns">
+      <button class="modal-btn-cancel" onclick="closeFeedModal()">취소</button>
+      <button class="modal-btn-save" onclick="saveFeed()">저장하기 💗</button>
+    </div>
+  </div>
+</div>
+
+<!-- 몸무게 기록 모달 -->
+<div class="modal-overlay" id="weight-modal">
+  <div class="modal-sheet">
+    <div class="modal-handle"></div>
+    <div class="modal-title">⚖️ 몸무게 기록</div>
+    <div class="modal-date-label" id="weight-modal-date">날짜</div>
+    <div class="modal-section-label">몸무게 (kg)</div>
+    <input class="modal-input" id="weight-input" type="number" placeholder="예) 4.2" min="0" max="30" step="0.01">
+    <div class="modal-btns">
+      <button class="modal-btn-cancel" onclick="closeWeightModal()">취소</button>
+      <button class="modal-btn-save" onclick="saveWeight()">저장하기 💗</button>
+    </div>
+  </div>
+</div>
+
+<!-- 안내 토스트 (섭취량/체중 측정 안내) -->
+<div class="info-toast" id="info-toast">
+  <div class="info-toast-box">
+    <div class="info-toast-title" id="info-toast-title">안내</div>
+    <div class="info-toast-body" id="info-toast-body"></div>
+    <div class="info-toast-btns">
+      <button class="info-toast-skip" onclick="skipInfoToast()">다시 안보기</button>
+      <button class="info-toast-btn" onclick="closeInfoToast()">확인했어요 ✓</button>
+    </div>
+  </div>
+</div>
+
+<!-- 하단 네비 -->
+<div class="bottom-nav" id="bottom-nav" style="display:none">
+  <button class="nav-btn active" id="nav-home" onclick="switchTab('home')">
+    <span class="nav-icon">🏠</span>FAQ
+  </button>
+  <button class="nav-btn" id="nav-records" onclick="switchTab('records')">
+    <span class="nav-icon">📋</span>기록
+  </button>
+  <button class="nav-btn" id="nav-community" onclick="switchTab('community')">
+    <span class="nav-icon">👨‍👩‍👧</span>커뮤니티
+  </button>
+  <button class="nav-btn" id="nav-videos" onclick="switchTab('videos')">
+    <span class="nav-icon">▶️</span>영상
+  </button>
+  <!-- 출처 모달 (phone 안에 위치해야 position:absolute가 정상 동작) -->
+  <div class="source-overlay" id="source-overlay">
+    <div class="source-sheet">
+      <div class="source-handle"></div>
+      <div class="source-title">📋 정보 출처</div>
+      <div class="source-item">
+        <div class="source-pub">서울아산병원 선천성심장병센터</div>
+        <div class="source-name">수술 후 일상생활 | 자주하는 질문 | 건강상담</div>
+        <div class="source-url">https://iloveheart.amc.seoul.kr/asan/depts/iloveheart/K/bbs.do?menuId=4532</div>
+      </div>
+      <div class="source-item">
+        <div class="source-pub">삼성서울병원 선천성 및 소아심장병센터</div>
+        <div class="source-name">선천성 및 소아심장병센터 안내</div>
+        <div class="source-url">http://www.samsunghospital.com/dept/main/index.do?DP_CODE=CHDC&amp;MENU_ID=008031</div>
+      </div>
+      <div class="source-item">
+        <div class="source-pub">삼성서울병원 유튜브 · 대한민국 공인 의료 서비스 제공자</div>
+        <div class="source-name">소아 심장외과 전문의가 알려드리는 선천성 심장병에 대한 모든 것 [닥터트루스] 슬기로운 심장생활 34</div>
+        <div class="source-url">https://www.youtube.com/watch?v=_GmVl3Ihh_o</div>
+      </div>
+      <div class="source-item">
+        <div class="source-pub">삼성서울병원 유튜브 · 대한민국 공인 의료 서비스 제공자</div>
+        <div class="source-name">작고 소중한 아기 심장에 구멍이? [SMC 방실방실] EP.01</div>
+        <div class="source-url">https://www.youtube.com/watch?v=qVG_MwpgG0g</div>
+      </div>
+      <div class="source-item">
+        <div class="source-pub">복마니바다Bada 유튜브</div>
+        <div class="source-name">선천성 심장병 • 대동맥 축착 • 심실중격결손 • 퇴원 후 일상 [육아 VLOG] Ep.3</div>
+        <div class="source-url">https://www.youtube.com/watch?v=iurFfReNr7s</div>
+      </div>
+      <div class="source-item">
+        <div class="source-pub">삼성서울병원 유튜브 · 대한민국 공인 의료 서비스 제공자</div>
+        <div class="source-name">선천성 심장병 환자의 운동 [Dr.송은 심장 진료 중] 여섯 번째 진료</div>
+        <div class="source-url">https://www.youtube.com/watch?v=ZPBE5bIWCls</div>
+      </div>
+      <div class="source-item">
+        <div class="source-pub">서울아산병원 유튜브 · 대한민국 공인 의료 서비스 제공자</div>
+        <div class="source-name">선천성 심장병 환자의 홈모니터링</div>
+        <div class="source-url">https://www.youtube.com/watch?v=5AhKuoII3Tw</div>
+      </div>
+      <button class="source-close" onclick="closeSourceModal()">닫기</button>
+    </div>
+  </div>
+
+</div><!-- /phone -->
+
+<script>
+/* ═══════════════════════════════════════════
+   FAQ 데이터
+═══════════════════════════════════════════ */
+const FAQ_CATS=[
+  {id:0,title:'수술 후 병원 방문',icon:'🏥',color:'linear-gradient(120deg,#FF6B8A,#FF8FAA)',emergency:false,items:[
+    {q:'수술 후 예방주사는 언제부터 맞히나요?',a:'선천성 심장병 아이도 정상 아이와 똑같이 예방접종을 해주어야 하지만, MMR(홍역, 볼거리, 풍진)과 같은 생백신은 수술 전 2주 이내, 수술 후 6~7개월 이내에는 예방접종을 하지 않습니다.\n\n그 외의 사백신은 수술 일정과 상관 없이 수술 직전·직후 모두 투여 가능합니다. 수술 전 예방접종을 한 경우에는 그 다음 차례부터 순서대로 접종합니다.\n\n예방주사를 맞고 열이 나는 경우에는 해열제를 복용하도록 합니다.'},
+    {q:'심장병이 있는데 동네병원으로 다녀도 되나요?',a:'모든 건강문제는 우선 가까운 동네의 담당 의사와 상담하여 해결하도록 하고, 그 문제가 심장에 관한 특수 문제라고 생각될 경우에만 대학병원의 소아심장 전문의에게 다시 진료를 받는 것이 좋습니다.'},
+    {q:'수술 후 정기 검진은 얼마나 자주 해야 하나요?',a:'영유아인 경우에는 대개 6개월에 한번, 학령기 아동인 경우에는 1년에 한번 정도 외래에서 정기적인 진찰을 받게 되며 필요 시에는 심초음파, 심전도 등의 심장 검사를 합니다.\n\n이는 수술 후 후유증을 미리 예방하거나 조기에 발견하기 위함이며, 건강한 아동도 1년에 한번은 정규 신체검사를 받아야 하는 것과 비슷하니 너무 걱정하지 않으셔도 됩니다.'},
+    {q:'수술 후 치과에 가도 되나요?',a:'심장수술을 받은 후 3~6개월 간 치과치료는 가급적 피하는 것이 좋습니다. 치과 치료를 할 경우에는 반드시 항생제를 미리 투여해야 합니다.\n\n만 2~3세 이후에는 적어도 6개월마다 치과를 방문하여 구강 검사를 하고, 평소에 구강 위생에 관심을 갖는 것이 중요합니다.'},
+  ]},
+  {id:1,title:'수술 후 일상생활',icon:'🏠',color:'linear-gradient(120deg,#FFAA44,#FFCC77)',emergency:false,items:[
+    {q:'수술 후 비행기를 타도 되나요?',a:'일반적으로 심장수술을 받은 후 퇴원하게 되면 언제든지 비행기를 탈 수 있습니다. 다만 수술 후 비행기 여행이 계획되어 있는 경우 담당 의사와의 상의가 필요합니다.\n\n비행기 탑승 중 어지럼증이나 두통, 구토 증상이 있을 수 있는데 이것은 심장 수술의 문제라기 보다는 멀미 증상일 가능성이 높습니다.'},
+    {q:'수술 후 보행기는 언제부터 탈 수 있나요?',a:'수술 후에 2개월 동안은 앞가슴뼈와 상처 보호를 위해 태우지 않는 게 좋으며, 2개월 이후에 보행기의 앞부분에 두꺼운 수건을 받쳐서 아기의 앞가슴이 딱딱한 곳과 계속 부딪히지 않게 하여 태울 수 있습니다.'},
+    {q:'수술 후 아이를 언제부터 업어줄 수 있나요?',a:'업는 동작은 수술 후 2개월까지는 피하는 것이 좋습니다. 아기가 어릴수록 가슴뼈가 약하기 때문에 가슴이 보자기와 보호자의 등 사이에 끼어 심폐기능에 좋지 않습니다.\n\n대신 안거나 요람이나 유모차에 태우는 것은 가능합니다.'},
+    {q:'수술 후 활동량은 얼마나 제한해야 하나요?',a:'수술 후 아이의 활동량을 일부러 제한하는 것은 의미가 없으며 그대로 두는 것이 최선입니다. 단, 개심수술의 경우 뼈가 완전히 다시 붙는 2개월 정도는 이 부위의 충격을 피하는 것이 좋습니다.'},
+    {q:'수술 후 샤워는 어떻게 하나요?',a:'목욕은 수술 부위에 물이 들어가지 않도록 조심해서 물수건으로 닦아내거나, 가벼운 샤워 정도는 가능합니다. 통 목욕은 상처의 딱지가 떨어지고 난 후 가능합니다.'},
+    {q:'앞으로 살아가는 동안 아이의 활동을 더 조심해야 할까요?',a:'너무 과잉보호 하거나, 할 수 있는 일도 못하게 하는 것은 좋지 않습니다. 대개는 수술 후에 운동, 정상적인 활동이 다 가능하고 운동도 제한하지 않습니다.'},
+  ]},
+  {id:2,title:'수술 후 흉터관리',icon:'🩹',color:'linear-gradient(120deg,#5B8DEF,#88AAFF)',emergency:false,items:[
+    {q:'수술 후 흉터가 크게 남을까요? 자라다 보면 흉터가 작아지나요?',a:'가슴을 여는 수술이기 때문에 흉터 크기를 줄이는 데 한계가 있는 것은 사실입니다. 가슴 부위 흉터는 아무는 과정에서 호흡을 하기 때문에 자꾸 당겨져 더 두껍게 만드는 요인이 되기도 합니다.\n\n아이가 자라면서 몸이 커지기 때문에 흉터의 상대적인 크기는 작아 보일 수 있지만, 흉터 자체가 사라지거나 눈에 띄게 줄어들기는 어렵습니다. 다만 적절한 치료와 관리를 통해 흉터를 최소화하는 것은 가능합니다.'},
+    {q:'흉터를 없애기 위한 치료는 어떤 것이 있나요?',a:'1년이 지나면 상처가 고착화되기 때문에 레이저 치료를 해도 더 좋아지기 어렵습니다. 따라서 수술 후 2달~1년에 레이저 치료를 하거나, 흉터에 얇은 실리콘 젤 시트를 붙이거나, 스테로이드 주사를 놓는 등 치료를 병행합니다.\n\n현실적으로 완전히 없애는 것은 어렵지만, 위와 같은 치료를 통해 하얗고 가느다란 선만 남는 상태가 최선의 목표라고 말씀드릴 수 있으며, 흉터 경과는 환자마다 달라질 수 있습니다.'},
+    {q:'흉터나 수술 부위 관련해서 언제 병원에 와야 할까요?',a:'과다한 부종, 눌렀을 때의 강한 통증, 분비물이 있으면 의사와 상의합니다. 혹시라도 놀다가 가슴의 흉골부 부위가 부딪힌 경우에는 가능한 외래를 방문하여 진료를 받도록 합니다.'},
+  ]},
+  {id:3,title:'심장병에 대한 오해',icon:'💡',color:'linear-gradient(120deg,#52C87A,#7ADDA0)',emergency:false,items:[
+    {q:'선천성 심장병은 유전인가요? 부모 잘못일까봐 걱정돼요.',a:'\'선천적인 것\'과 \'유전적인 것\'은 다릅니다. \'선천적\'이라는 뜻은 엄마 뱃속에서 나올 때부터 가지고 있었다는 뜻일 뿐이지, 유전적인 요인과 관계가 있는 경우는 그렇게 많지 않습니다.\n\n따라서 선천성 심장병 아기가 태어났다고 해서 부모님이 크게 죄책감을 가지시지 않으셔도 됩니다.'},
+    {q:'다음 아기도 심장병을 앓게 되면 어떡하나요?',a:'부모나 형제 중에 선천성 심장병을 가지고 있으면 새로 태어나는 아기가 선천성 심장병을 가질 위험이 3배 정도 높아진다고 알려져 있습니다. 하지만 선천성 심장병을 가지고 있을 확률 자체가 0.8%이기 때문에, 2.4%의 빈도가 되는 것입니다.\n\n즉, 97~98%는 심장병을 안 가진 아기가 나온다는 뜻이므로 너무 크게 걱정하지 않으셔도 됩니다.'},
+    {q:'수술 후 체육 활동, 달리기 등을 하지 말아야 하나요?',a:'이는 과거 80년대 심장 수술이 활발하게 시작되던 시기에 생긴 일종의 편견입니다.\n\n이제는 의료 기술이 발전했고, 굉장히 어린 나이에 교정을 하므로 상당수는 1회의 수술 후에 정상적인 생활 영위가 가능합니다. 대개는 수술 후에 운동, 정상적인 활동이 다 가능하고 수명도 정상 수명을 유지할 수 있습니다.'},
+  ]},
+  {id:4,title:'가정에서의 응급상황 안내',icon:'🚨',color:'linear-gradient(120deg,#FF4D6D,#FF7A90)',emergency:true,items:[]},
+];
+
+/* ═══════════════════════════════════════════
+   상태
+═══════════════════════════════════════════ */
+// diaryData[key] = { clinic:bool, entries:[{chips,text,time}], feeds:[{type,amount,count,reaction,time}], weight:number|null }
+let diaryData = {};
+let calYear, calMonth, selectedDateKey = null;
+let currentRecTab = 'diary';
+let feedType = 'bottle';
+let feedReaction = '잘 먹음';
+
+(function initCal(){
+  const now = new Date();
+  calYear = now.getFullYear();
+  calMonth = now.getMonth();
+})();
+
+/* ═══════════════════════════════════════════
+   스플래시 → 홈 (2초)
+═══════════════════════════════════════════ */
+setTimeout(()=>{
+  document.getElementById('screen-splash').classList.remove('active');
+  document.getElementById('screen-home').classList.add('active');
+  document.getElementById('bottom-nav').style.display = 'flex';
+}, 2000);
+
+/* ═══════════════════════════════════════════
+   탭 전환
+═══════════════════════════════════════════ */
+function switchTab(tab){
+  ['home','records','community','videos'].forEach(t=>{
+    document.getElementById('screen-'+t).classList.remove('active');
+    const nb = document.getElementById('nav-'+t);
+    if(nb) nb.classList.remove('active');
+  });
+  document.getElementById('screen-faq').classList.remove('active');
+  document.getElementById('screen-report').classList.remove('active');
+  document.getElementById('screen-'+tab).classList.add('active');
+  const nb = document.getElementById('nav-'+tab);
+  if(nb) nb.classList.add('active');
+  if(tab === 'records') renderCal();
+}
+
+/* ═══════════════════════════════════════════
+   기록 탭 내부 탭 전환
+═══════════════════════════════════════════ */
+function switchRecTab(tab){
+  currentRecTab = tab;
+  ['diary','chart','report'].forEach(t=>{
+    const tabBtn = document.getElementById('rtab-'+t);
+    if(tabBtn) tabBtn.classList.toggle('active', t===tab);
+    const scrollEl = document.getElementById('rec-scroll-'+t);
+    if(scrollEl) scrollEl.style.display = t===tab ? '' : 'none';
+  });
+  // 캘린더/범례 그래프/보고서탭에선 숨김
+  document.getElementById('rec-cal').style.display = (tab==='chart'||tab==='report') ? 'none' : '';
+  document.getElementById('rec-legend').style.display = (tab==='chart'||tab==='report') ? 'none' : '';
+  if(tab==='chart') renderCharts();
+  if(tab==='report') renderInlineReport();
+}
+
+/* ═══════════════════════════════════════════
+   FAQ
+═══════════════════════════════════════════ */
+function openFAQ(idx){
+  const cat = FAQ_CATS[idx];
+  document.getElementById('faq-title').textContent = cat.title;
+  document.getElementById('faq-banner-icon').textContent = cat.icon;
+  document.getElementById('faq-banner-text').textContent = cat.title;
+  document.getElementById('faq-banner').style.background = cat.color;
+
+  const emergCard = document.getElementById('faq-emergency-card');
+  emergCard.style.display = cat.emergency ? 'block' : 'none';
+
+  const list = document.getElementById('faq-list');
+  list.innerHTML = '';
+  cat.items.forEach(item=>{
+    const el = document.createElement('div');
+    el.className = 'faq-item';
+    el.innerHTML = '<div class="faq-q" onclick="toggleFAQ(this.parentElement)"><div class="faq-q-badge">Q</div><div class="faq-q-text">'+item.q+'</div><div class="faq-q-arrow">▼</div></div><div class="faq-a">'+item.a.replace(/\n/g,'<br>')+'</div>';
+    list.appendChild(el);
+  });
+
+  ['home','records','community','videos'].forEach(t=>document.getElementById('screen-'+t).classList.remove('active'));
+  document.getElementById('screen-faq').classList.add('active');
+  ['home','records','community','videos'].forEach(t=>{const nb=document.getElementById('nav-'+t);if(nb)nb.classList.remove('active')});
+}
+function toggleFAQ(item){item.classList.toggle('open')}
+function goBackHome(){
+  document.getElementById('screen-faq').classList.remove('active');
+  document.getElementById('screen-home').classList.add('active');
+  document.getElementById('nav-home').classList.add('active');
+}
+
+/* ═══════════════════════════════════════════
+   캘린더
+═══════════════════════════════════════════ */
+function dateKey(y,m,d){return y+'-'+String(m+1).padStart(2,'0')+'-'+String(d).padStart(2,'0')}
+
+function renderCal(){
+  const KR=['1월','2월','3월','4월','5월','6월','7월','8월','9월','10월','11월','12월'];
+  document.getElementById('cal-month-label').textContent = calYear+'년 '+KR[calMonth];
+  const grid = document.getElementById('cal-grid');
+  grid.innerHTML = '';
+  const today = new Date();
+  const firstDay = new Date(calYear,calMonth,1).getDay();
+  const daysInMonth = new Date(calYear,calMonth+1,0).getDate();
+  const daysInPrev = new Date(calYear,calMonth,0).getDate();
+  let cells = [];
+  for(let i=firstDay-1;i>=0;i--) cells.push({d:daysInPrev-i,month:'prev'});
+  for(let d=1;d<=daysInMonth;d++) cells.push({d,month:'cur'});
+  while(cells.length%7!==0) cells.push({d:cells.length-firstDay-daysInMonth+1,month:'next'});
+
+  cells.forEach((cell,i)=>{
+    const div = document.createElement('div');
+    div.className = 'cal-day';
+    const dow = i%7;
+    if(dow===0) div.classList.add('sun');
+    if(dow===6) div.classList.add('sat');
+    if(cell.month!=='cur') div.classList.add('other-month');
+
+    let key = null;
+    if(cell.month==='cur'){
+      key = dateKey(calYear,calMonth,cell.d);
+      if(today.getFullYear()===calYear&&today.getMonth()===calMonth&&today.getDate()===cell.d) div.classList.add('today');
+      if(selectedDateKey===key) div.classList.add('selected');
+      const dd = diaryData[key];
+      if(dd&&dd.clinic) div.classList.add('clinic-day');
+    }
+    const numEl = document.createElement('div');
+    numEl.className = 'cal-day-num';
+    numEl.textContent = cell.d;
+    div.appendChild(numEl);
+
+    if(cell.month==='cur'&&key){
+      const dots = document.createElement('div');
+      dots.className = 'cal-day-dots';
+      const dd = diaryData[key];
+      if(dd){
+        if(dd.entries&&dd.entries.length>0){const d=document.createElement('div');d.className='cal-dot cal-dot-symptom';dots.appendChild(d)}
+        if(dd.feeds&&dd.feeds.length>0){const d=document.createElement('div');d.className='cal-dot cal-dot-feed';dots.appendChild(d)}
+        if(dd.weight!=null){const d=document.createElement('div');d.className='cal-dot cal-dot-weight';dots.appendChild(d)}
+        if(dd.clinic){const d=document.createElement('div');d.className='cal-dot cal-dot-clinic';dots.appendChild(d)}
+      }
+      div.appendChild(dots);
+      div.onclick = ()=>selectDate(key,calYear,calMonth,cell.d);
+    }
+    grid.appendChild(div);
+  });
+}
+
+function calMove(dir){
+  calMonth += dir;
+  if(calMonth>11){calMonth=0;calYear++}
+  if(calMonth<0){calMonth=11;calYear--}
+  renderCal();
+}
+
+/* ═══════════════════════════════════════════
+   날짜 선택
+═══════════════════════════════════════════ */
+function selectDate(key,y,m,d){
+  selectedDateKey = key;
+  renderCal();
+  const KR=['1월','2월','3월','4월','5월','6월','7월','8월','9월','10월','11월','12월'];
+  const label = y+'년 '+KR[m]+' '+d+'일';
+  document.getElementById('ddp-date').textContent = label;
+  renderDayPanelCombined(key);
+}
+
+/* ── 통합 날짜 패널 (증상+수유+몸무게) ── */
+function renderDayPanelCombined(key){
+  const dd = diaryData[key]||{clinic:false,entries:[],feeds:[],weight:null};
+  const badgesEl = document.getElementById('ddp-badges');
+  const bodyEl = document.getElementById('ddp-body');
+  badgesEl.innerHTML = '';
+
+  // 외래 배지
+  if(dd.clinic){const b=document.createElement('div');b.className='ddp-badge-clinic';b.textContent='🏥 외래';badgesEl.appendChild(b)}
+
+  // 추가 버튼들
+  const addBtn = document.createElement('div');
+  addBtn.className = 'ddp-badge-add';
+  addBtn.textContent = '+ 증상';
+  addBtn.onclick = ()=>openMemoModal(key);
+  badgesEl.appendChild(addBtn);
+
+  const addFeedBtn = document.createElement('div');
+  addFeedBtn.className = 'ddp-badge-add';
+  addFeedBtn.style.cssText = 'background:#E8F5FF;border-color:#A8D5FF;color:var(--blue)';
+  addFeedBtn.textContent = '+ 수유';
+  addFeedBtn.onclick = ()=>openFeedModal(key);
+  badgesEl.appendChild(addFeedBtn);
+
+  const addWeightBtn = document.createElement('div');
+  addWeightBtn.className = 'ddp-badge-add';
+  addWeightBtn.style.cssText = 'background:#F5E8FF;border-color:#DDA8FF;color:var(--purple)';
+  addWeightBtn.textContent = '+ 몸무게';
+  addWeightBtn.onclick = ()=>openWeightModal(key);
+  badgesEl.appendChild(addWeightBtn);
+
+  bodyEl.innerHTML = '';
+  let hasAny = false;
+
+  // 몸무게
+  if(dd.weight!=null){
+    hasAny = true;
+    const wEl = document.createElement('div');
+    wEl.className = 'symptom-entry';
+    wEl.style.background = '#F5E8FF';
+    wEl.innerHTML = '<div class="day-summary-row"><div class="day-summary-chip" style="background:#EDD5FF">⚖️ <span>'+dd.weight+' kg</span></div></div>'
+      +'<button class="symptom-del" onclick="deleteWeight(\''+key+'\')" style="background:#DDA8FF;color:#fff">✕</button>';
+    bodyEl.appendChild(wEl);
+  }
+
+  // 수유 합산 + 개별
+  if(dd.feeds&&dd.feeds.length>0){
+    hasAny = true;
+    let totalCC=0, totalBreastCount=0;
+    dd.feeds.forEach(f=>{
+      if(f.type==='bottle') totalCC += (parseInt(f.amount)||0);
+      else totalBreastCount += (parseInt(f.count)||0);
+    });
+    const sumEl = document.createElement('div');
+    sumEl.className = 'day-summary-row';
+    sumEl.style.marginBottom='4px';
+    if(totalCC>0) sumEl.innerHTML += '<div class="day-summary-chip">🍼 총 <span>'+totalCC+'cc</span></div>';
+    if(totalBreastCount>0) sumEl.innerHTML += '<div class="day-summary-chip">🤱 모유 <span>'+totalBreastCount+'회</span></div>';
+    bodyEl.appendChild(sumEl);
+    dd.feeds.forEach((f,idx)=>{
+      const el = document.createElement('div');
+      el.className = 'symptom-entry';
+      el.style.background = '#F0FFF4';
+      let txt = f.type==='bottle' ? '🍼 '+f.amount+'cc' : '🤱 모유 '+f.count+'회';
+      if(f.reaction) txt += ' · '+f.reaction;
+      el.innerHTML = '<div class="symptom-entry-text">'+txt+'</div><div class="symptom-entry-time">'+f.time+'</div>'
+        +'<button class="symptom-del" onclick="deleteFeed(\''+key+'\','+idx+')" style="background:#A8EEC0;color:#2A7A00">✕</button>';
+      bodyEl.appendChild(el);
+    });
+  }
+
+  // 증상
+  if(dd.entries&&dd.entries.length>0){
+    hasAny = true;
+    if(bodyEl.children.length>0){
+      const divider = document.createElement('div');
+      divider.style.cssText='height:1px;background:var(--border);margin:6px 0';
+      bodyEl.appendChild(divider);
+    }
+    dd.entries.forEach((entry,idx)=>{
+      const el = document.createElement('div');
+      el.className = 'symptom-entry';
+      let html = '';
+      if(entry.chips&&entry.chips.length>0){html+='<div class="symptom-entry-chips">';entry.chips.forEach(c=>{html+='<span class="symptom-chip-display">'+c+'</span>'});html+='</div>'}
+      if(entry.text) html+='<div class="symptom-entry-text">'+escHtml(entry.text)+'</div>';
+      html+='<div class="symptom-entry-time">'+entry.time+'</div>';
+      html+='<button class="symptom-del" onclick="deleteEntry(\''+key+'\','+idx+')">✕</button>';
+      el.innerHTML = html;
+      bodyEl.appendChild(el);
+    });
+  }
+
+  if(!hasAny){
+    bodyEl.innerHTML = '<div class="ddp-empty">기록이 없어요. 위 버튼으로 추가하세요</div>';
+  }
+
+  // 외래 토글
+  const clinicRow = document.createElement('div');
+  clinicRow.className = 'clinic-set-row';
+  clinicRow.innerHTML = '<div class="clinic-set-label">🏥 외래 방문일로 설정</div>';
+  const toggle = document.createElement('button');
+  toggle.className = 'clinic-toggle '+(dd.clinic?'on':'off');
+  toggle.textContent = dd.clinic?'설정됨':'설정 안됨';
+  toggle.onclick = ()=>toggleClinic(key);
+  clinicRow.appendChild(toggle);
+  bodyEl.appendChild(clinicRow);
+}
+
+function toggleClinic(key){
+  if(!diaryData[key]) diaryData[key]={clinic:false,entries:[],feeds:[],weight:null};
+  diaryData[key].clinic = !diaryData[key].clinic;
+  renderCal();
+  renderDayPanelCombined(key);
+}
+function deleteEntry(key,idx){
+  if(!diaryData[key]) return;
+  diaryData[key].entries.splice(idx,1);
+  renderCal();
+  renderDayPanelCombined(key);
+}
+function deleteFeed(key,idx){
+  if(!diaryData[key]) return;
+  diaryData[key].feeds.splice(idx,1);
+  renderCal();
+  renderDayPanelCombined(key);
+}
+function deleteWeight(key){
+  if(!diaryData[key]) return;
+  diaryData[key].weight = null;
+  renderCal();
+  renderDayPanelCombined(key);
+}
+
+/* ═══════════════════════════════════════════
+   증상 모달
+═══════════════════════════════════════════ */
+let modalDateKey = null;
+function openMemoModal(key){
+  modalDateKey = key;
+  const parts = key.split('-');
+  document.getElementById('modal-date-label').textContent = parts[0]+'년 '+parseInt(parts[1])+'월 '+parseInt(parts[2])+'일';
+  document.querySelectorAll('#symptom-chips .symptom-chip').forEach(c=>c.classList.remove('selected'));
+  document.getElementById('modal-textarea').value = '';
+  document.getElementById('memo-modal').classList.add('show');
+}
+function closeMemoModal(){document.getElementById('memo-modal').classList.remove('show');modalDateKey=null}
+function toggleChip(el){el.classList.toggle('selected')}
+function saveMemo(){
+  if(!modalDateKey) return;
+  const chips = [...document.querySelectorAll('#symptom-chips .symptom-chip.selected')].map(c=>c.textContent);
+  const text = document.getElementById('modal-textarea').value.trim();
+  if(chips.length===0&&!text){closeMemoModal();return}
+  if(!diaryData[modalDateKey]) diaryData[modalDateKey]={clinic:false,entries:[],feeds:[],weight:null};
+  const now = new Date();
+  const timeStr = now.getHours().toString().padStart(2,'0')+':'+now.getMinutes().toString().padStart(2,'0');
+  diaryData[modalDateKey].entries.push({chips,text,time:'기록 시각 '+timeStr});
+  closeMemoModal();
+  renderCal();
+  if(selectedDateKey===modalDateKey) renderDayPanelCombined(modalDateKey);
+}
+
+/* ═══════════════════════════════════════════
+   수유 모달
+═══════════════════════════════════════════ */
+let feedModalKey = null;
+function openFeedModal(key){
+  feedModalKey = key;
+  const parts = key.split('-');
+  document.getElementById('feed-modal-date').textContent = parts[0]+'년 '+parseInt(parts[1])+'월 '+parseInt(parts[2])+'일';
+  feedType = 'bottle';
+  feedReaction = '잘 먹음';
+  document.getElementById('feed-bottle-fields').style.display = '';
+  document.getElementById('feed-breast-fields').style.display = 'none';
+  document.querySelectorAll('#feed-type-row .modal-radio').forEach((b,i)=>b.classList.toggle('selected',i===0));
+  document.querySelectorAll('#feed-reaction-row .modal-radio').forEach((b,i)=>b.classList.toggle('selected',i===0));
+  document.getElementById('feed-amount').value = '';
+  document.getElementById('feed-count').value = '';
+  document.getElementById('feed-modal').classList.add('show');
+  // 섭취량 안내 토스트
+  showInfoToast('섭취량 측정 안내',
+    '지난 24시간 동안 아기가 먹은 우유의 양을 모두 더한 값을 의미합니다.\n\n분유나 모유에 상관없이 젖병에 담아서 먹인 경우, 젖병에 표시된 눈금을 읽어 양을 측정합니다.\n\n모유를 직접 수유한 경우에는 양을 정확히 알 수 없으니 수유 횟수를 기록합니다.');
+}
+function closeFeedModal(){document.getElementById('feed-modal').classList.remove('show');feedModalKey=null}
+function selectFeedType(el,type){
+  feedType = type;
+  document.querySelectorAll('#feed-type-row .modal-radio').forEach(b=>b.classList.remove('selected'));
+  el.classList.add('selected');
+  document.getElementById('feed-bottle-fields').style.display = type==='bottle' ? '' : 'none';
+  document.getElementById('feed-breast-fields').style.display = type==='breast' ? '' : 'none';
+}
+function selectReaction(el,r){
+  feedReaction = r;
+  document.querySelectorAll('#feed-reaction-row .modal-radio').forEach(b=>b.classList.remove('selected'));
+  el.classList.add('selected');
+}
+function saveFeed(){
+  if(!feedModalKey) return;
+  if(!diaryData[feedModalKey]) diaryData[feedModalKey]={clinic:false,entries:[],feeds:[],weight:null};
+  const now = new Date();
+  const timeStr = now.getHours().toString().padStart(2,'0')+':'+now.getMinutes().toString().padStart(2,'0');
+  if(feedType==='bottle'){
+    const amount = document.getElementById('feed-amount').value;
+    if(!amount){closeFeedModal();return}
+    diaryData[feedModalKey].feeds.push({type:'bottle',amount,reaction:feedReaction,time:timeStr});
+  } else {
+    const count = document.getElementById('feed-count').value;
+    if(!count){closeFeedModal();return}
+    diaryData[feedModalKey].feeds.push({type:'breast',count,time:timeStr});
+  }
+  closeFeedModal();
+  renderCal();
+  if(selectedDateKey===feedModalKey) renderDayPanelCombined(feedModalKey);
+}
+
+/* ═══════════════════════════════════════════
+   몸무게 모달
+═══════════════════════════════════════════ */
+let weightModalKey = null;
+function openWeightModal(key){
+  weightModalKey = key;
+  const parts = key.split('-');
+  document.getElementById('weight-modal-date').textContent = parts[0]+'년 '+parseInt(parts[1])+'월 '+parseInt(parts[2])+'일';
+  document.getElementById('weight-input').value = '';
+  const dd = diaryData[key];
+  if(dd&&dd.weight!=null) document.getElementById('weight-input').value = dd.weight;
+  document.getElementById('weight-modal').classList.add('show');
+  showInfoToast('체중 측정 안내',
+    '매일 동일한 시간에 체중 측정계를 바닥이 평평한 곳에 두고, 아기의 옷을 벗긴 뒤 새 기저귀를 채운 상태에서 측정해야 합니다.');
+}
+function closeWeightModal(){document.getElementById('weight-modal').classList.remove('show');weightModalKey=null}
+function saveWeight(){
+  if(!weightModalKey) return;
+  const val = parseFloat(document.getElementById('weight-input').value);
+  if(isNaN(val)||val<=0){closeWeightModal();return}
+  if(!diaryData[weightModalKey]) diaryData[weightModalKey]={clinic:false,entries:[],feeds:[],weight:null};
+  diaryData[weightModalKey].weight = val;
+  closeWeightModal();
+  renderCal();
+  if(selectedDateKey===weightModalKey) renderDayPanelCombined(weightModalKey);
+}
+
+/* ═══════════════════════════════════════════
+   안내 토스트
+═══════════════════════════════════════════ */
+let _pendingModal = null;
+let _skipToasts = {};
+function showInfoToast(title, body){
+  const key = title;
+  if(_skipToasts[key]) return;
+  document.getElementById('info-toast-title').textContent = title;
+  document.getElementById('info-toast-body').textContent = body;
+  document.getElementById('info-toast').dataset.toastKey = key;
+  document.getElementById('info-toast').classList.add('show');
+}
+function closeInfoToast(){
+  document.getElementById('info-toast').classList.remove('show');
+}
+function skipInfoToast(){
+  const key = document.getElementById('info-toast').dataset.toastKey;
+  if(key) _skipToasts[key] = true;
+  closeInfoToast();
+}
+
+/* ═══════════════════════════════════════════
+   차트 (Canvas 직접 그리기)
+═══════════════════════════════════════════ */
+function renderCharts(){
+  const keys = Object.keys(diaryData).sort().slice(-14); // 최근 14일
+
+  // 몸무게 차트
+  drawLineChart('chart-weight', keys, keys.map(k=>{
+    const dd = diaryData[k];
+    return dd&&dd.weight!=null ? dd.weight : null;
+  }), 'var(--purple)', '#F5E8FF');
+
+  // 수유량 차트 (cc만)
+  drawBarChart('chart-feed', keys, keys.map(k=>{
+    const dd = diaryData[k];
+    if(!dd||!dd.feeds||dd.feeds.length===0) return 0;
+    let total = 0;
+    dd.feeds.forEach(f=>{
+      if(f.type==='bottle') total += (parseInt(f.amount)||0);
+      // 모유 직수유는 cc 환산 불가이므로 제외
+    });
+    return total;
+  }), '#52C87A', '#DCFFEE');
+}
+
+function drawLineChart(canvasId, labels, data, lineColor, fillColor){
+  const canvas = document.getElementById(canvasId);
+  if(!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const W = canvas.offsetWidth||300, H = canvas.offsetHeight||140;
+  canvas.width = W; canvas.height = H;
+  ctx.clearRect(0,0,W,H);
+
+  const validData = data.filter(v=>v!=null);
+  if(validData.length===0){
+    ctx.fillStyle='#AAA';ctx.font='13px sans-serif';ctx.textAlign='center';
+    ctx.fillText('기록된 데이터가 없어요',W/2,H/2);return;
+  }
+  const pad = {t:16,b:24,l:36,r:12};
+  const chartW = W-pad.l-pad.r, chartH = H-pad.t-pad.b;
+  const minV = Math.min(...validData)*0.97, maxV = Math.max(...validData)*1.03;
+  const range = maxV-minV||1;
+  const n = labels.length;
+  const step = chartW/(n-1||1);
+
+  // 그리드
+  ctx.strokeStyle='#EEE';ctx.lineWidth=1;
+  for(let i=0;i<=3;i++){const y=pad.t+chartH*(i/3);ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(W-pad.r,y);ctx.stroke()}
+
+  // 채우기
+  ctx.beginPath();
+  let started=false;
+  data.forEach((v,i)=>{
+    if(v==null) return;
+    const x=pad.l+i*step, y=pad.t+chartH*(1-(v-minV)/range);
+    if(!started){ctx.moveTo(x,y);started=true}else ctx.lineTo(x,y);
+  });
+  ctx.lineTo(pad.l+(n-1)*step, pad.t+chartH);ctx.lineTo(pad.l,pad.t+chartH);ctx.closePath();
+  ctx.fillStyle=fillColor;ctx.fill();
+
+  // 선
+  ctx.beginPath();started=false;
+  data.forEach((v,i)=>{
+    if(v==null) return;
+    const x=pad.l+i*step, y=pad.t+chartH*(1-(v-minV)/range);
+    if(!started){ctx.moveTo(x,y);started=true}else ctx.lineTo(x,y);
+  });
+  ctx.strokeStyle=lineColor;ctx.lineWidth=2.5;ctx.lineJoin='round';ctx.stroke();
+
+  // 점
+  data.forEach((v,i)=>{
+    if(v==null) return;
+    const x=pad.l+i*step, y=pad.t+chartH*(1-(v-minV)/range);
+    ctx.beginPath();ctx.arc(x,y,4,0,Math.PI*2);ctx.fillStyle='#fff';ctx.fill();
+    ctx.strokeStyle=lineColor;ctx.lineWidth=2;ctx.stroke();
+  });
+
+  // x 레이블 (일만)
+  ctx.fillStyle='#AAA';ctx.font='10px sans-serif';ctx.textAlign='center';
+  labels.forEach((k,i)=>{
+    const d=parseInt(k.split('-')[2]);
+    const x=pad.l+i*step;
+    ctx.fillText(d+'일',x,H-6);
+  });
+
+  // y 레이블
+  ctx.textAlign='right';
+  [minV,maxV].forEach((v,i)=>{
+    const y=i===0?pad.t+chartH:pad.t;
+    ctx.fillText(v.toFixed(2),pad.l-4,y+4);
+  });
+}
+
+function drawBarChart(canvasId, labels, data, barColor, _){
+  const canvas = document.getElementById(canvasId);
+  if(!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const W = canvas.offsetWidth||300, H = canvas.offsetHeight||140;
+  canvas.width = W; canvas.height = H;
+  ctx.clearRect(0,0,W,H);
+  if(data.every(v=>v===0)){
+    ctx.fillStyle='#AAA';ctx.font='13px sans-serif';ctx.textAlign='center';
+    ctx.fillText('기록된 데이터가 없어요',W/2,H/2);return;
+  }
+  const pad={t:16,b:24,l:36,r:12};
+  const chartW=W-pad.l-pad.r, chartH=H-pad.t-pad.b;
+  const maxV=Math.max(...data)||1;
+  const n=labels.length, barW=chartW/n*0.55, gap=chartW/n;
+  ctx.strokeStyle='#EEE';ctx.lineWidth=1;
+  for(let i=0;i<=3;i++){const y=pad.t+chartH*(i/3);ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(W-pad.r,y);ctx.stroke()}
+  data.forEach((v,i)=>{
+    const x=pad.l+i*gap+(gap-barW)/2;
+    const bh=chartH*(v/maxV);
+    const y=pad.t+chartH-bh;
+    const r=4;
+    ctx.beginPath();
+    ctx.moveTo(x+r,y);ctx.lineTo(x+barW-r,y);ctx.quadraticCurveTo(x+barW,y,x+barW,y+r);
+    ctx.lineTo(x+barW,pad.t+chartH);ctx.lineTo(x,pad.t+chartH);ctx.lineTo(x,y+r);
+    ctx.quadraticCurveTo(x,y,x+r,y);ctx.closePath();
+    ctx.fillStyle=barColor;ctx.fill();
+  });
+  ctx.fillStyle='#AAA';ctx.font='10px sans-serif';ctx.textAlign='center';
+  labels.forEach((k,i)=>{
+    const d=parseInt(k.split('-')[2]);
+    ctx.fillText(d+'일',pad.l+i*gap+gap/2,H-6);
+  });
+  ctx.textAlign='right';
+  ctx.fillText(maxV,pad.l-4,pad.t+6);
+  ctx.fillText(0,pad.l-4,pad.t+chartH+4);
+}
+
+/* ═══════════════════════════════════════════
+   보고서
+═══════════════════════════════════════════ */
+function openReport(){
+  const keys = Object.keys(diaryData).sort();
+  const headerArea = document.getElementById('report-header-area');
+  const bodyEl = document.getElementById('report-body');
+  let totalEntries=0;
+  keys.forEach(k=>{
+    const dd=diaryData[k];
+    if(dd.entries&&dd.entries.length>0) totalEntries+=dd.entries.length;
+  });
+  const period = keys.length>0?keys[0]+' ~ '+keys[keys.length-1]:'기록 없음';
+  headerArea.innerHTML='<div class="report-header-card">'
+    +'<div class="report-header-title">💗 콩닥케어 보고서</div>'
+    +'<div class="report-header-period">기간: '+period+'</div>'
+    +'<div class="report-header-stats">'
+    +'<div class="report-stat"><div class="report-stat-num">'+totalEntries+'</div><div class="report-stat-label">증상기록</div></div>'
+    +'</div></div>';
+
+  if(keys.length===0){
+    bodyEl.innerHTML='<div class="report-empty">아직 기록이 없어요</div>';
+  } else {
+    bodyEl.innerHTML='';
+    keys.forEach(k=>{
+      const dd=diaryData[k];
+      if(!dd.entries||dd.entries.length===0) return;
+      const parts=k.split('-');
+      const dateStr=parts[0]+'년 '+parseInt(parts[1])+'월 '+parseInt(parts[2])+'일';
+      let block='<div class="report-day-block"><div class="report-day-header"><div class="report-day-date">'+dateStr+'</div></div>';
+      dd.entries.forEach(e=>{
+        block+='<div class="report-symptom-row">';
+        if(e.chips&&e.chips.length>0){block+='<div class="report-symptom-chips-row">';e.chips.forEach(c=>{block+='<span class="report-chip">'+c+'</span>'});block+='</div>'}
+        if(e.text) block+=escHtml(e.text)+'<br>';
+        block+='<span style="font-size:11px;color:var(--tx3)">'+e.time+'</span></div>';
+      });
+      block+='</div>';
+      bodyEl.innerHTML+=block;
+    });
+    if(!bodyEl.innerHTML) bodyEl.innerHTML='<div class="report-empty">증상 기록이 없어요</div>';
+  }
+  ['home','records','community','videos'].forEach(t=>document.getElementById('screen-'+t).classList.remove('active'));
+  document.getElementById('screen-faq').classList.remove('active');
+  document.getElementById('screen-report').classList.add('active');
+}
+function closeReport(){
+  document.getElementById('screen-report').classList.remove('active');
+  document.getElementById('screen-records').classList.add('active');
+  document.getElementById('nav-records').classList.add('active');
+}
+
+function renderInlineReport(){
+  const keys = Object.keys(diaryData).sort();
+  const area = document.getElementById('report-inline-area');
+  if(!area) return;
+
+  let totalEntries=0,totalClinic=0,totalFeedDays=0,totalWeightDays=0;
+  keys.forEach(k=>{
+    const dd=diaryData[k];
+    if(dd.clinic) totalClinic++;
+    if(dd.entries&&dd.entries.length>0) totalEntries+=dd.entries.length;
+    if(dd.feeds&&dd.feeds.length>0) totalFeedDays++;
+    if(dd.weight!=null) totalWeightDays++;
+  });
+  const period = keys.length>0?keys[0]+' ~ '+keys[keys.length-1]:'기록 없음';
+
+  let html = '<div class="report-header-card">'
+    +'<div class="report-header-title">💗 콩닥케어 보고서</div>'
+    +'<div class="report-header-period">기간: '+period+'</div>'
+    +'<div class="report-header-stats">'
+    +'<div class="report-stat"><div class="report-stat-num">'+totalEntries+'</div><div class="report-stat-label">증상기록</div></div>'
+    +'<div class="report-stat"><div class="report-stat-num">'+totalFeedDays+'</div><div class="report-stat-label">수유기록일</div></div>'
+    +'<div class="report-stat"><div class="report-stat-num">'+totalWeightDays+'</div><div class="report-stat-label">체중기록일</div></div>'
+    +'<div class="report-stat"><div class="report-stat-num">'+totalClinic+'</div><div class="report-stat-label">외래방문</div></div>'
+    +'</div></div>'
+    +'<div class="report-section-title">📅 날짜별 기록</div>';
+
+  if(keys.length===0){
+    html+='<div class="report-empty">아직 기록이 없어요</div>';
+  } else {
+    let hasBlock=false;
+    keys.forEach(k=>{
+      const dd=diaryData[k];
+      const hasData=dd.entries&&dd.entries.length>0||dd.feeds&&dd.feeds.length>0||dd.weight!=null||dd.clinic;
+      if(!hasData) return;
+      hasBlock=true;
+      const parts=k.split('-');
+      const dateStr=parts[0]+'년 '+parseInt(parts[1])+'월 '+parseInt(parts[2])+'일';
+      html+='<div class="report-day-block"><div class="report-day-header"><div class="report-day-date">'+dateStr+'</div>';
+      if(dd.clinic) html+='<div class="report-day-clinic-tag">🏥 외래</div>';
+      html+='</div>';
+      if(dd.weight!=null){
+        html+='<div class="report-symptom-row"><span class="report-weight-chip">⚖️ '+dd.weight+' kg</span></div>';
+      }
+      if(dd.feeds&&dd.feeds.length>0){
+        let totalCC=0,totalBC=0;
+        dd.feeds.forEach(f=>{if(f.type==='bottle')totalCC+=(parseInt(f.amount)||0);else totalBC+=(parseInt(f.count)||0)});
+        html+='<div class="report-symptom-row">';
+        if(totalCC>0) html+='<span class="report-feed-chip">🍼 총 '+totalCC+'cc</span> ';
+        if(totalBC>0) html+='<span class="report-feed-chip">🤱 모유 '+totalBC+'회</span>';
+        html+='<br><span style="font-size:11px;color:var(--tx3)">수유 '+dd.feeds.length+'회 기록</span></div>';
+      }
+      if(dd.entries&&dd.entries.length>0){
+        dd.entries.forEach(e=>{
+          html+='<div class="report-symptom-row">';
+          if(e.chips&&e.chips.length>0){html+='<div class="report-symptom-chips-row">';e.chips.forEach(c=>{html+='<span class="report-chip">'+c+'</span>'});html+='</div>'}
+          if(e.text) html+=escHtml(e.text)+'<br>';
+          html+='<span style="font-size:11px;color:var(--tx3)">'+e.time+'</span></div>';
+        });
+      }
+      html+='</div>';
+    });
+    if(!hasBlock) html+='<div class="report-empty">기록된 데이터가 없어요</div>';
+  }
+  html+='<div class="report-tip-box" style="margin-top:8px"><div class="report-tip-text">💡 이 보고서를 의사 선생님께 보여드리면<br>더 정확한 진료에 도움이 돼요</div></div>';
+  area.innerHTML = html;
+}
+function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function openSourceModal(){document.getElementById('source-overlay').classList.add('show')}
+function closeSourceModal(){document.getElementById('source-overlay').classList.remove('show')}
+
+
+</script>
+</div>
+</body>
+</html>
